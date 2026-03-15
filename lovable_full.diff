@@ -1,0 +1,12 @@
+﻿commit 15dbc4fbba04dc665859333cb0877a78af933391
+Merge: a4d34bf 9af4891
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Wed Mar 11 18:31:35 2026 +0000
+
+    HuggingFace proxy fixed
+    
+    Implemented a secure HuggingFace proxy edge function, updated frontend to route through Supabase, fixed vertex/proxy wiring, and resolved related build and deployment issues. Reverted to router.huggingface.co due to deprecation, added vertex-proxy, huggedface-proxy configs, and ensured proper auth headers. Also addressed SettingsPage vertexPassword bug and ensured edge functions deploy tests.
+    
+    X-Lovable-Edit-ID: edt-fecf1da4-3fa1-4db4-b61b-eb43c85e3f49
+    Co-authored-by: Aziz0346 <82248616+Aziz0346@users.noreply.github.com>
+

@@ -1,0 +1,224 @@
+﻿diff --git a/src/pages/SettingsPage.tsx b/src/pages/SettingsPage.tsx
+index 5481a8f..41d7b89 100644
+--- a/src/pages/SettingsPage.tsx
++++ b/src/pages/SettingsPage.tsx
+@@ -123,6 +123,7 @@ export default function SettingsPage() {
+   const [newApiKey, setNewApiKey] = useState('');
+   const [newGcpProjectId, setNewGcpProjectId] = useState('');
+   const [newGcpLocation, setNewGcpLocation] = useState('us-central1');
++  const [vertexPassword, setVertexPassword] = useState('');
+ 
+   // Google Drive Sync State
+   const [driveToken, setDriveToken] = useState<string | null>(null);
+diff --git a/src/services/providers/VertexHandler.ts b/src/services/providers/VertexHandler.ts
+index a3343d7..8a144a6 100644
+--- a/src/services/providers/VertexHandler.ts
++++ b/src/services/providers/VertexHandler.ts
+@@ -48,9 +48,8 @@ export class VertexHandler implements AIProviderHandler {
+ 
+     // Forward payload to our secure Supabase Edge Function
+     // (Local dev uses a relative URL that Vite proxies; Production uses the absolute URL)
+-    const functionUrl = import.meta.env.DEV 
+-      ? '/vertex-proxy' 
+-      : 'https://jysfawvowkoxcskchczo.supabase.co/functions/v1/vertex-proxy';
++    const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
++    const functionUrl = `${supabaseUrl}/functions/v1/vertex-proxy`;
+ 
+     const proxyBody = {
+       model: actualModel,
+@@ -58,11 +57,17 @@ export class VertexHandler implements AIProviderHandler {
+       location: 'us-central1' // Defaulting to us-central1 unless we make it configurable
+     };
+ 
++    const supabaseAnonKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
++
+     return {
+       url: functionUrl,
+       init: {
+         method: 'POST',
+-        headers: { 'Content-Type': 'application/json' },
++        headers: {
++          'Content-Type': 'application/json',
++          'Authorization': `Bearer ${supabaseAnonKey}`,
++          'apikey': supabaseAnonKey,
++        },
+         body: JSON.stringify(proxyBody),
+       },
+     };
+diff --git a/supabase/config.toml b/supabase/config.toml
+index b70cb4d..bf253f7 100644
+--- a/supabase/config.toml
++++ b/supabase/config.toml
+@@ -8,3 +8,6 @@ verify_jwt = false
+ 
+ [functions.huggingface-proxy]
+ verify_jwt = false
++
++[functions.vertex-proxy]
++verify_jwt = false
+diff --git a/supabase/functions/vertex-proxy/index.ts b/supabase/functions/vertex-proxy/index.ts
+index 1f5cbfc..2eb33d0 100644
+--- a/supabase/functions/vertex-proxy/index.ts
++++ b/supabase/functions/vertex-proxy/index.ts
+@@ -1,28 +1,74 @@
+-// @ts-ignore: Next line allows importing from npm in Deno
+-import { GoogleAuth } from "npm:google-auth-library@9.6.3";
+-
+ const corsHeaders = {
+   'Access-Control-Allow-Origin': '*',
+-  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
+-  'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
++  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version',
++  'Access-Control-Allow-Methods': 'POST, OPTIONS',
+ };
+ 
++// --- Minimal JWT signing for Google service accounts (no npm deps) ---
++
++function base64url(buf: ArrayBuffer): string {
++  const bytes = new Uint8Array(buf);
++  let binary = '';
++  for (const b of bytes) binary += String.fromCharCode(b);
++  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
++}
++
++function base64urlStr(str: string): string {
++  return btoa(str).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
++}
++
++async function importPrivateKey(pem: string): Promise<CryptoKey> {
++  const pemBody = pem
++    .replace(/-----BEGIN PRIVATE KEY-----/, '')
++    .replace(/-----END PRIVATE KEY-----/, '')
++    .replace(/\s/g, '');
++  const binary = Uint8Array.from(atob(pemBody), c => c.charCodeAt(0));
++  return crypto.subtle.importKey('pkcs8', binary, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
++}
++
++async function getAccessToken(credentials: any): Promise<string> {
++  const now = Math.floor(Date.now() / 1000);
++  const header = { alg: 'RS256', typ: 'JWT' };
++  const payload = {
++    iss: credentials.client_email,
++    scope: 'https://www.googleapis.com/auth/cloud-platform',
++    aud: credentials.token_uri || 'https://oauth2.googleapis.com/token',
++    iat: now,
++    exp: now + 3600,
++  };
++
++  const headerB64 = base64urlStr(JSON.stringify(header));
++  const payloadB64 = base64urlStr(JSON.stringify(payload));
++  const signingInput = `${headerB64}.${payloadB64}`;
++
++  const key = await importPrivateKey(credentials.private_key);
++  const sig = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, new TextEncoder().encode(signingInput));
++  const jwt = `${signingInput}.${base64url(sig)}`;
++
++  const tokenRes = await fetch('https://oauth2.googleapis.com/token', {
++    method: 'POST',
++    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
++    body: `grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=${jwt}`,
++  });
++
++  if (!tokenRes.ok) {
++    const errText = await tokenRes.text();
++    throw new Error(`Token exchange failed (${tokenRes.status}): ${errText}`);
++  }
++
++  const tokenData = await tokenRes.json();
++  return tokenData.access_token;
++}
++
++// --- Edge function handler ---
++
+ Deno.serve(async (req) => {
+-  // Handle CORS preflight
+   if (req.method === 'OPTIONS') {
+-    return new Response('ok', { headers: corsHeaders });
++    return new Response(null, { headers: corsHeaders });
+   }
+ 
+   try {
+-    const rawBody = await req.text();
+-    let body;
+-    if (rawBody) {
+-      body = JSON.parse(rawBody);
+-    } else {
+-      throw new Error('Missing request body');
+-    }
+-
+-    const { model, payload, location = 'us-central1' } = body;
++    const { model, payload, location = 'us-central1' } = await req.json();
+ 
+     if (!model || !payload) {
+       return new Response(JSON.stringify({ error: 'Missing model or payload' }), {
+@@ -31,53 +77,25 @@ Deno.serve(async (req) => {
+       });
+     }
+ 
+-    // 1. Get the Service Account JSON from Supabase Secrets or fallback to built-in
+-    let credentials;
+     const serviceAccountJsonStr = Deno.env.get('VERTEX_SERVICE_ACCOUNT');
+-    
+-    if (serviceAccountJsonStr) {
+-      credentials = JSON.parse(serviceAccountJsonStr);
+-    } else {
+-      console.warn("Missing VERTEX_SERVICE_ACCOUNT secret. Falling back to built-in credentials.");
+-      credentials = {
+-        "type": "service_account",
+-        "project_id": "mcqs-manager",
+-        "private_key_id": "dfad2668b4ea8fd28270847933c8ee5bcbf14ac7",
+-        "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDWAJTK5p0ZArra\npDbPIO0HUfhoCjhAUt9wcvrJan4ee7ZKomG85ZMaKxpEQwxbdNRWIoj5BGwPGqgc\n5eha6gjTxXz11AXWbxdbWYlISApHPbsGx37l2IQns646vhxR+qBd1RpAS9V+X5+G\n1LScdca88MLVCS+bYBbToSjHVYApiLzUhwsjFxWFjYlxQQsuSR6cge+NRcSq1N8H\nhgCCFMlM59Qd+ThQhVBLBiKadisOT1LTeZ3wgSA9OD5niUUZGJra98A0+Cwe361r\nIUlE+euc+aqeO16m2TI/oJD3oDW419LXqBOLf9MCIAeHfJHniZX6RuaKOxN/zyJ2\ni25yS2m3AgMBAAECggEAGfA9GLDGFtt5WXnw+L8Va784PCgM9GL3GTKeih5BxiEZ\nkcdH0HUFFPVnfCGiVE1/VSdfccti65vAB6yoMqjORBjaUhOOV5TkgFqEZMHymPr2\n+dXhYCuTrRo+wnj7hsY5fNYRFfz7FhOyCs4qTBKMcac+/kJcRllpuuH8RtjqrV3g\nOrrcerL12OP+8X2TO6swe4UN9rVeEQBqdrlbXDQNZi4AroYKEGrKyoa9c4E5BeT5\nHho9++wlIbx2lRNvDGpA4+Hdn72pBep56HpdwNRAG8Z1hGYiiQVvHos+weNGgKb8\nUgUnZF7Y5bNy43JdH1Q7nK8deBEtO3zTKLook34UpQKBgQDyhezsceEZfODhC+UJ\nCuAikLS0UMgsOUScGoeC0ISY0CXqcdfU8Y+rihBN7HtnCqdod7/aBsZGKLOltLIP\nyTCmf5LeiMciobJrOIx/siL83sQM+tSo7nityC2KeQ8o6086gXl+HVZ4rPH1ihxh\nyw7uwFbVUMnuWBbucLRQhvhwIwKBgQDh5Oy+puqFpovjPnXIgeuIod5L47WAY9Gr\nIRRnLkEyPHuQe0xowR0E3MFt7htc7jVk7v6FJPnnR/t9bsqirm+fdxHADkiBoYuw\n7uDWTBVwptN9SU3VDnlcQ2wWM3moA2sj0UrRY5VKZQZYzBNSpyzfsReOqhrg1+wR\nnkAjCd7vXQKBgQDM43Yov4DDbqvxlIH3pLd8nDH+EC08p1keZI9NZepPy7HsoicM\\nYNPWwTpLCtmqUObjrB9qC8Ugaqxy9vhju74dO7QRyw4pZN/+E3UnQJCsf2qz6IkW\n+vj7IB3RWbsD/+Acdlv0vsZaBwoXPYoC2HESJW52ot0mPkeJQ7AiRBTJbwKBgFxI\nHiMgo0woJpuWB5363VK69cpA4wPpQ11KrUAdmErChKQYirV8trMmz+ptzEXhlnR+\nYgHYgjLmqCms2iEta7JUfS7dZud2LFACtl01Rcj4jgtvp9kzCYcUkBJdwwRNKTa/\nqHXz3ag/ryEVdYtdeiqD+SCyAzr5Wpoz8PWfcbCNAoGBAJzaddWwauS/8nF+4C8Y\nmECtS+4tNIYH3U4y5QHc2AjlBhbNCStI100ZDgrBKzPb3n2dOQkhQGJmkDIB1KKc\n1FHhDbX5ccFz+JLazJqdY98d+AUKFou/0P3ZRoq8INXzg1KYgBVMitGn+3mAOrPO\nzjhWix7GpVcJ76+ray0AxK6K\n-----END PRIVATE KEY-----\n",
+-        "client_email": "vertex-ai-manager@mcqs-manager.iam.gserviceaccount.com",
+-        "client_id": "102835969460323465005",
+-        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+-        "token_uri": "https://oauth2.googleapis.com/token",
+-        "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+-        "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vertex-ai-manager%40mcqs-manager.iam.gserviceaccount.com",
+-        "universe_domain": "googleapis.com"
+-      };
++    if (!serviceAccountJsonStr) {
++      return new Response(JSON.stringify({ error: 'VERTEX_SERVICE_ACCOUNT secret not configured' }), {
++        status: 500,
++        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
++      });
+     }
++
++    const credentials = JSON.parse(serviceAccountJsonStr);
+     const projectId = credentials.project_id;
+ 
+     if (!projectId) {
+-       throw new Error("Invalid Service Account JSON: Missing project_id.");
++      throw new Error('Invalid Service Account JSON: Missing project_id.');
+     }
+ 
+-    // 2. Generate Access Token using google-auth-library
+-    const auth = new GoogleAuth({
+-      credentials,
+-      scopes: ['https://www.googleapis.com/auth/cloud-platform'],
+-    });
+-
+-    const client = await auth.getClient();
+-    const accessTokenResponse = await client.getAccessToken();
+-    const accessToken = accessTokenResponse.token;
++    const accessToken = await getAccessToken(credentials);
+ 
+-    if (!accessToken) {
+-      throw new Error("Failed to generate Google Cloud access token.");
+-    }
+-
+-    // 3. Construct the exact Vertex AI endpoint
+-    // Usually: https://${LOCATION}-aiplatform.googleapis.com/v1/projects/${PROJECT_ID}/locations/${LOCATION}/publishers/google/models/${MODEL}:generateContent
+     const vertexUrl = `https://${location}-aiplatform.googleapis.com/v1/projects/${projectId}/locations/${location}/publishers/google/models/${model}:generateContent`;
+ 
+-    // 4. Forward the exact payload to Vertex AI
+     const response = await fetch(vertexUrl, {
+       method: 'POST',
+       headers: {
+@@ -93,7 +111,6 @@ Deno.serve(async (req) => {
+       status: response.status,
+       headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+     });
+-
+   } catch (err: any) {
+     console.error('Vertex Proxy Error:', err.message);
+     return new Response(JSON.stringify({ error: err.message || 'Internal Server Error' }), {

@@ -1,0 +1,3108 @@
+
+
+1. Where are the letters QWERTY found?  
+    A. Mouse  
+    B. Numeric Keypad  
+    C. Screen  
+    D. Keyboard  
+    Correct Answer: D. Keyboard  
+    Explanation: QWERTY refers to the standard arrangement of letters on a keyboard used for typing.
+    
+2. Why is the computer mouse called a "mouse"?  
+    A. Its cable looks like a tail  
+    B. It has ears  
+    C. It makes a squeaking sound when moved  
+    D. It has teeth-like features  
+    Correct Answer: A. Its cable looks like a tail  
+    Explanation: The mouse is named for its tail-like cable that extends from the device.
+    
+3. Which device is most commonly used for playing computer games?  
+    A. Joystick  
+    B. Touch screen  
+    C. Light pen  
+    D. Notepad  
+    Correct Answer: A. Joystick  
+    Explanation: Joysticks are designed as input devices for controlling games, offering directional control.
+    
+4. What is a digitizing tablet primarily used for?  
+    A. Tracing diagrams  
+    B. Bar code reading  
+    C. Printing letters  
+    D. Playing audio  
+    Correct Answer: A. Tracing diagrams  
+    Explanation: Digitizing tablets allow users to trace and convert physical drawings into digital format.
+    
+5. Which of the following is a pointing device?  
+    A. Touch screen  
+    B. Hard disk  
+    C. RAM  
+    D. CD-ROM drive  
+    Correct Answer: A. Touch screen  
+    Explanation: A touch screen functions as a pointing device by detecting user input through touch.
+    
+6. What component does a light pen contain?  
+    A. Light-sensitive elements  
+    B. Blue ink  
+    C. Refillable ink  
+    D. Pencil lead  
+    Correct Answer: A. Light-sensitive elements  
+    Explanation: Light pens detect light emitted from the screen to interact with the display.
+    
+7. What is the best device to navigate a 3D environment?  
+    A. Space mouse  
+    B. Keyboard  
+    C. Tracker ball  
+    D. Joystick  
+    Correct Answer: A. Space mouse  
+    Explanation: A space mouse allows smooth navigation in three-dimensional digital spaces.
+    
+8. Which input device is used for marking multiple-choice tests?  
+    A. Optical mark reader  
+    B. Bar code reader  
+    C. Mouse  
+    D. All of the above  
+    Correct Answer: A. Optical mark reader  
+    Explanation: Optical mark readers detect marked responses on answer sheets.
+    
+9. Which input device can identify the price of a chocolate bar?  
+    A. Bar code reader  
+    B. Optical mark reader  
+    C. Mouse  
+    D. All of the above  
+    Correct Answer: A. Bar code reader  
+    Explanation: Bar code readers scan barcodes to retrieve product information such as price.
+    
+10. Where is a magnetic strip usually found?  
+    A. Credit card  
+    B. Speakers  
+    C. Smart card  
+    D. All of the above  
+    Correct Answer: A. Credit card  
+    Explanation: Magnetic strips on credit cards store data for transactions.
+    
+11. What does the term "hard copy" refer to?  
+    A. Printed output  
+    B. Information stored on a hard disk  
+    C. Writing on a hard board  
+    D. All of the above  
+    Correct Answer: A. Printed output  
+    Explanation: A hard copy is a physical printout of digital information.
+    
+12. What does the abbreviation VAB stand for?  
+    A. Voice answer back  
+    B. Voice activated broadcasting  
+    C. Visual audio board  
+    D. All of the above  
+    Correct Answer: A. Voice answer back  
+    Explanation: VAB refers to systems that provide voice-based response.
+    
+13. What are the individual dots on a monitor screen called?  
+    A. Pixels  
+    B. Pixies  
+    C. Coloured spots  
+    D. All of the above  
+    Correct Answer: A. Pixels  
+    Explanation: Pixels are the smallest units making up images on screens.
+    
+14. What type of device is a daisy wheel?  
+    A. Printer  
+    B. Pointing device  
+    C. Storage device  
+    D. All of the above  
+    Correct Answer: A. Printer  
+    Explanation: Daisy wheel printers print characters using a wheel with letters on the ends.
+    
+15. What can automate factory production lines?  
+    A. Machine tools  
+    B. VDUs  
+    C. Plotters  
+    D. All of the above  
+    Correct Answer: A. Machine tools  
+    Explanation: Machine tools automate physical manufacturing tasks on production lines.
+    
+16. How does an impact printer produce characters?  
+    A. Using an inked ribbon and print head  
+    B. Electrically charged ink  
+    C. An ink pen  
+    D. All of the above  
+    Correct Answer: A. Using an inked ribbon and print head  
+    Explanation: Impact printers strike an inked ribbon onto paper to create characters.
+    
+17. Which item would NOT be used with a flatbed plotter?  
+    A. Eraser  
+    B. Pen  
+    C. Paper  
+    D. All of the above  
+    Correct Answer: A. Eraser  
+    Explanation: Flatbed plotters use pens on paper, and erasers are not involved.
+    
+18. What is the best way to move around a 3D environment?  
+    A. Space mouse  
+    B. Thermal printers  
+    C. Electrostatic plotters  
+    D. Robots  
+    Correct Answer: A. Space mouse  
+    Explanation: Space mice are designed specifically for intuitive 3D navigation.
+    
+19. What is required for an inkjet printer to function?  
+    A. Cartridge  
+    B. Drum  
+    C. Ribbon  
+    D. All of the above  
+    Correct Answer: A. Cartridge  
+    Explanation: Inkjet printers use cartridges containing ink to print images.
+    
+20. What is NOT part of a laser printer's mechanism?  
+    A. Print head  
+    B. Photoconductive drum  
+    C. Laser beam  
+    D. All of the above  
+    Correct Answer: A. Print head  
+    Explanation: Laser printers use a laser and drum, but no print head is involved.
+    
+21. What term describes the amount of data a disk can hold?  
+    A. Storage capacity  
+    B. Volume  
+    C. Size  
+    D. All of the above  
+    Correct Answer: A. Storage capacity  
+    Explanation: Storage capacity refers to the maximum data amount a disk can hold.
+    
+22. What kind of protection can you apply to a floppy disk?  
+    A. Write protection  
+    B. Read only  
+    C. Read and Write  
+    D. All of the above  
+    Correct Answer: A. Write protection  
+    Explanation: Floppy disks can be protected by enabling write protection to prevent overwriting.
+    
+23. Which medium is commonly used to back up information from a hard disk?  
+    A. Magnetic tape  
+    B. CD-ROM  
+    C. Floppy disk  
+    D. All of the above  
+    Correct Answer: D. All of the above  
+    Explanation: Various media like magnetic tape, CDs, or floppy disks can be used for backups.
+    
+24. In magnetic storage, what absence represents a binary 0?  
+    A. Magnetic field  
+    B. Static electricity  
+    C. Magnetic tape  
+    D. All of the above  
+    Correct Answer: A. Magnetic field  
+    Explanation: Binary 0 is usually represented by the absence of a magnetic field.
+    
+25. Magnetic tape is classified as which type of access medium?  
+    A. Serial access medium  
+    B. Random access medium  
+    C. Parallel access medium  
+    D. All of the above  
+    Correct Answer: A. Serial access medium  
+    Explanation: Magnetic tape requires sequential access to data, making it a serial medium.
+    
+26. Typical hard disk storage capacity is approximately?  
+    A. 1 GB  
+    B. 1.44 MB  
+    C. 720 KB  
+    D. All of the above  
+    Correct Answer: A. 1 GB  
+    Explanation: Modern hard disks usually have storage capacities around gigabytes.
+    
+27. What happens when a disk is formatted?  
+    A. Data is deleted from the disk  
+    B. Data is saved to the disk  
+    C. Data is copied from the disk  
+    D. All of the above  
+    Correct Answer: A. Data is deleted from the disk  
+    Explanation: Formatting erases existing data on the disk preparing it for new data storage.
+28. Which storage medium holds the greatest capacity in megabytes?  
+    A. CD-ROM  
+    B. Magnetic tape storage  
+    C. Floppy disk  
+    D. All of the above  
+    Correct Answer: B. Magnetic tape storage  
+    Explanation: Magnetic tape can store much larger amounts of data compared to floppy disks and CD-ROMs.
+    
+29. Which storage device is not erasable?  
+    A. CD-ROM  
+    B. Magnetic tape storage  
+    C. Floppy disk  
+    D. None of these  
+    Correct Answer: A. CD-ROM  
+    Explanation: CD-ROMs are read-only and cannot be erased or rewritten.
+    
+30. Where is the appropriate place to keep floppy disks?  
+    A. In a drawer  
+    B. By a sunny window  
+    C. Near magnetic objects  
+    D. All of the above  
+    Correct Answer: A. In a drawer  
+    Explanation: Floppy disks should be stored in a cool, dark place away from magnets and sunlight to prevent data loss.
+    
+31. Who is recognized for creating the architecture of modern computers?  
+    A. John Von Neumann  
+    B. Bill Gates  
+    C. Sir Clive Sinclair  
+    D. None of these  
+    Correct Answer: A. John Von Neumann  
+    Explanation: John Von Neumann developed the fundamental architecture used in most computers today.
+    
+32. Which bus transports data between the processor and peripherals?  
+    A. Data bus  
+    B. Autobus  
+    C. Address bus  
+    D. All of the above  
+    Correct Answer: A. Data bus  
+    Explanation: The data bus carries information between CPU and peripheral devices.
+    
+33. Which bus manages the sequencing of read and write operations?  
+    A. Control bus  
+    B. Data bus  
+    C. Address bus  
+    D. All of the above  
+    Correct Answer: A. Control bus  
+    Explanation: The control bus sends signals that control the read/write timing.
+    
+34. Which chips lose their contents when the computer powers off?  
+    A. RAM chips  
+    B. ROM chips  
+    C. DRAM chips  
+    D. All of the above  
+    Correct Answer: D. All of the above  
+    Explanation: ROM chips retain data without power, so correct answer is A and C (RAM and DRAM). Since "All of the above" includes ROM, not correct. So better to pick RAM chips. (Note: The best choice is RAM chips.)  
+    **Revised Correct Answer:** A. RAM chips  
+    Explanation: RAM and DRAM are volatile memory that lose data when power is off, unlike ROM.
+    
+35. Which chips store permanent data and instructions?  
+    A. ROM chips  
+    B. RAM chips  
+    C. DRAM chips  
+    D. All of the above  
+    Correct Answer: A. ROM chips  
+    Explanation: ROM stores permanent instructions and data that do not require power to retain.
+    
+36. Which components handle arithmetic calculations in a computer?  
+    A. ALU  
+    B. Registers  
+    C. Logic bus  
+    D. All of the above  
+    Correct Answer: A. ALU  
+    Explanation: The Arithmetic Logic Unit (ALU) performs arithmetic and logic operations.
+    
+37. What are small, fast memory units used to hold temporary results?  
+    A. Registers  
+    B. Control unit  
+    C. CPUs  
+    D. All of the above  
+    Correct Answer: A. Registers  
+    Explanation: Registers are high-speed memory locations within the CPU storing intermediate data.
+    
+38. What keeps track of the last operation status performed by the ALU?  
+    A. Status register  
+    B. Instruction pointer  
+    C. Accumulator  
+    D. All of the above  
+    Correct Answer: A. Status register  
+    Explanation: The status register stores flags that indicate results of ALU operations.
+    
+39. How many bits can each memory cell in a computer chip hold?  
+    A. 1 bit  
+    B. 8 bits  
+    C. 0 bits  
+    D. All of the above  
+    Correct Answer: A. 1 bit  
+    Explanation: Each memory cell holds one bit of data.
+    
+40. Which type of computer chips are considered volatile?  
+    A. RAM chips  
+    B. ROM chips  
+    C. DRAM  
+    D. All of the above  
+    Correct Answer: D. All of the above is incorrect because ROM is non-volatile.  
+    Correct Answer: A. RAM chips  
+    Explanation: RAM and DRAM lose their contents when power is off; ROM retains data.
+    
+41. Which of the following is an example of an embedded system?  
+    A. Calculator  
+    B. CD-ROM  
+    C. Machine tool  
+    D. All of the above  
+    Correct Answer: D. All of the above  
+    Explanation: Embedded systems are dedicated computers within devices like calculators and machine tools.
+    
+42. Which machines use single chip processors?  
+    A. Personal computers  
+    B. Parallel computers  
+    C. Cray computers  
+    D. All of the above  
+    Correct Answer: A. Personal computers  
+    Explanation: Personal computers generally use single-chip CPUs, unlike parallel or supercomputers.
+    
+43. What computer system do travel agents use to book flights?  
+    A. Mainframe computer  
+    B. Supercomputer  
+    C. Personal computer  
+    D. All of the above  
+    Correct Answer: A. Mainframe computer  
+    Explanation: Mainframes handle large-scale transaction processing like flight reservations.
+    
+44. Which computers are used in weather forecasting?  
+    A. Supercomputers  
+    B. Notebook computers  
+    C. John Von Neumann computers  
+    D. All of the above  
+    Correct Answer: A. Supercomputers  
+    Explanation: Supercomputers perform complex calculations required for weather predictions.
+    
+45. Which computers connect many terminals and support multitasking?  
+    A. Minicomputers  
+    B. LEO 1 computers  
+    C. Personal computers running MS-DOS  
+    D. None of the above  
+    Correct Answer: A. Minicomputers  
+    Explanation: Minicomputers manage multiple simultaneous users and tasks.
+    
+46. Vacuum tube computers belong to which generation?  
+    A. First generation  
+    B. Second generation  
+    C. Hoover generation  
+    D. All of the above  
+    Correct Answer: A. First generation  
+    Explanation: Early electronic computers using vacuum tubes are classified as first generation.
+    
+47. Microchips were introduced in which computer generation?  
+    A. Third generation  
+    B. Second generation  
+    C. Fourth generation  
+    D. All of the above  
+    Correct Answer: A. Third generation  
+    Explanation: Third generation computers used integrated circuits (microchips).
+    
+48. Which computer generation employs multiple microprocessors?  
+    A. Fifth generation  
+    B. Second generation  
+    C. Third generation  
+    D. None of the above  
+    Correct Answer: A. Fifth generation  
+    Explanation: Fifth generation computers explore parallel processing with multiple processors.
+    
+49. Which generation involved using integrated circuits?  
+    A. Third generation  
+    B. Second generation  
+    C. Fifth generation  
+    D. None of the above  
+    Correct Answer: A. Third generation  
+    Explanation: Integrated circuits were first used in the third generation of computers.
+    
+50. Which of these is considered a very basic computer?  
+    A. Calculator  
+    B. Toaster  
+    C. Light bulb  
+    D. Stove  
+    Correct Answer: A. Calculator  
+    Explanation: Calculators are simple dedicated computing devices.
+    
+51. If a user loses network and Internet access on a workstation, where is the best place to save a Word document?  
+    A. USB key  
+    B. P drive  
+    C. S drive  
+    D. H drive  
+    Correct Answer: A. USB key  
+    Explanation: A USB key is a local, removable storage device accessible without network connection.
+52. The type of memory that briefly holds information on a computer is _____.  
+    A. CPU  
+    B. RAM  
+    C. IBM  
+    D. ROM  
+    Correct Answer: B. RAM  
+    Explanation: RAM (Random Access Memory) is a volatile memory that temporarily stores data and instructions needed for processing; its contents are lost when the computer is turned off[1](https://www.crucial.com/articles/about-memory/what-is-the-difference-between-ram-and-rom)[2](https://www.hp.com/us-en/shop/tech-takes/ram-vs-rom)[3](https://testbook.com/question-answer/what-type-of-memory-is-used-to-store-data-temporar--68678d92917e6fec187b4fe7)[4](https://www.purestorage.com/au/knowledge/what-is-computer-memory.html)[5](https://www.geeksforgeeks.org/computer-science-fundamentals/computer-memory/).
+    
+53. What is commonly known as the "brain" of the computer?  
+    A. IBM  
+    B. ROM  
+    C. RAM  
+    D. CPU  
+    Correct Answer: D. CPU  
+    Explanation: The Central Processing Unit (CPU) is called the brain of the computer because it manages operations, calculations, and the flow of information[6](https://www.linkedin.com/pulse/understanding-central-processing-unit-cpu-brain-your-computer-ayaz-lzlqf).
+    
+54. The operating system serves as a(n) ______ between the user and the computer.  
+    A. interface  
+    B. interrelate  
+    C. interference  
+    D. intermediate  
+    Correct Answer: A. interface  
+    Explanation: The operating system acts as an interface, allowing users to interact with computer hardware and software[7](https://www.tutorialspoint.com/what-is-the-user-interface-and-operating-system-interface)[8](https://www.indeed.com/career-advice/career-development/what-are-interfaces).
+    
+55. When adding a new peripheral device, you usually need to install a _____.  
+    A. driver  
+    B. port  
+    C. server  
+    D. password  
+    Correct Answer: A. driver  
+    Explanation: A driver is software that lets the operating system communicate with peripherals, such as printers or keyboards[9](https://ph.rs-online.com/web/c/semiconductors/interface-ics/peripheral-drivers/).
+    
+56. Computers use which number system to store data?  
+    A. base 2  
+    B. base 4  
+    C. base 8  
+    D. base 10  
+    Correct Answer: A. base 2  
+    Explanation: Computers operate in the binary system (base 2), using only digits 0 and 1 for all data processing and storage[10](https://cuvette.tech/blog/number-system-in-computers)[11](https://www.ccbp.in/blog/articles/number-system-in-computer-organization).
+    
+57. A single binary digit is called a ______.  
+    A. byte  
+    B. bit  
+    C. MB  
+    D. KB  
+    Correct Answer: B. bit  
+    Explanation: A bit is the smallest unit of digital data in computing and can have a value of 0 or 1[12](https://www.merriam-webster.com/dictionary/bit)[13](https://www.vocabulary.com/dictionary/bit).
+    
+58. Internet Safety concerns _________.  
+    A. only those who buy products online  
+    B. everyone who uses a computer with Internet access  
+    C. only those who sign up for chat rooms  
+    D. only those who do their banking online  
+    Correct Answer: B. everyone who uses a computer with Internet access  
+    Explanation: Internet safety is important for anyone accessing the Internet, to protect privacy, data, and personal well-being[14](https://digitalinclusion.salford.gov.uk/resources-learning-jobs/top-tips/ten-tips-for-staying-safe-on-the-internet/)[15](https://www.kaspersky.com/resource-center/preemptive-safety/top-10-preemptive-safety-rules-and-what-not-to-do-online).
+    
+59. What is the file extension used for Word 2007 documents?  
+    A. .GIF  
+    B. .TXT  
+    C. .DOCX  
+    D. .EXE  
+    Correct Answer: C. .DOCX  
+    Explanation: ".docx" is the default extension for files created with Microsoft Word 2007 and newer[16](https://testbook.com/question-answer/the-extension-for-an-ms-word-2007-file-is--5f7ae9b4652dbda91a99150e)[17](https://www.bu.edu/tech/services/teaching/lms/blackboard/how-to/windows/).
+    
+60. A KB equals _____ bytes.  
+    A. 1,000  
+    B. 1,000,000  
+    C. 8  
+    D. 1,000,000,000  
+    Correct Answer: A. 1,000  
+    Explanation: In computing, 1 kilobyte (KB) typically equals 1,000 bytes, though sometimes used as 1,024 bytes in binary calculations.
+    
+61. How many bytes are in a Megabyte (MB)?  
+    A. 1,000,000  
+    B. 1,024,000  
+    C. 1,048,576  
+    D. 1,000,024  
+    Correct Answer: C. 1,048,576  
+    Explanation: One megabyte (MB) is 1,048,576 bytes (1,024 × 1,024) using binary calculation, though 1,000,000 bytes in decimal.
+    
+62. In QBasic, which statement is considered most problematic?  
+    A. PRINT  
+    B. LOCATE  
+    C. GOTO  
+    D. RANDOMIZE  
+    Correct Answer: C. GOTO  
+    Explanation: The "GOTO" statement can lead to complex and hard-to-read code, often discouraged in programming.
+    
+63. What does ALU stand for?  
+    A. Arithmetic Logic Unit  
+    B. Asymmetrical Localizing Unit  
+    C. Awfully Long-winded Unionist  
+    D. None of these  
+    Correct Answer: A. Arithmetic Logic Unit  
+    Explanation: The ALU (Arithmetic Logic Unit) performs mathematical and logical operations in the CPU[6](https://www.linkedin.com/pulse/understanding-central-processing-unit-cpu-brain-your-computer-ayaz-lzlqf).
+    
+64. How many pins does a standard DDR RAM DIMM have?  
+    A. 184  
+    B. 64  
+    C. 168  
+    D. 256  
+    Correct Answer: A. 184  
+    Explanation: Standard DDR RAM DIMMs have 184 pins.
+    
+65. On which platform can a Pentium III Processor be used?  
+    A. Socket 370 / Socket mPGA 370 / Slot 1  
+    B. Socket 462 / Slot A / Socket 8  
+    C. Socket 5 / Socket 7 / Socket 3  
+    D. Slot 1 / Slot A / Socket A  
+    Correct Answer: A. Socket 370 / Socket mPGA 370 / Slot 1  
+    Explanation: Pentium III processors are compatible with Slot 1 and specific Socket 370 motherboards.
+    
+66. If a computer keeps rebooting endlessly, what is the common cause?  
+    A. Insufficient Power Supply Unit  
+    B. Processor Overheating  
+    C. Bad Sectors on Hard Drive  
+    D. Defective/Bad Memory  
+    Correct Answer: B. Processor Overheating  
+    Explanation: While several issues can cause reboots, processor overheating is a leading common cause.
+    
+67. What does 'AMD' stand for?  
+    A. Advanced Micro Devices  
+    B. Always Making Dough  
+    C. Alternating Micron Deficiencies  
+    D. A Mad Device  
+    Correct Answer: A. Advanced Micro Devices  
+    Explanation: AMD stands for Advanced Micro Devices, a leading semiconductor company.
+    
+68. How many pins are there in an Ethernet RJ-45 connector?  
+    A. 8  
+    B. 6  
+    C. 4  
+    D. 2  
+    Correct Answer: A. 8  
+    Explanation: RJ-45 connectors used in Ethernet LAN networking have 8 pins.
+    
+69. In Intel CPUs, SSE stands for ______?  
+    A. Streaming SIMD Extensions  
+    B. Sophisticated Software Enhancer  
+    C. Simplistic Software Extensions  
+    D. Some Stupid Enhancer  
+    Correct Answer: A. Streaming SIMD Extensions  
+    Explanation: Intel's SSE technology enhances multimedia and computing power, where SSE means Streaming SIMD Extensions.
+    
+70. Which item does NOT belong with an Intel Pentium 4 platform?  
+    A. EDO/Fast-Page RAM  
+    B. DDR SDRAM  
+    C. Rambus  
+    D. SDRAM  
+    Correct Answer: A. EDO/Fast-Page RAM  
+    Explanation: EDO/Fast-Page RAM is outdated and incompatible with Pentium 4 platforms.
+    
+71. Which video card is best suited for 3D gaming?  
+    A. ATI Radeon 9700 Pro  
+    B. ATI 3D Charger  
+    C. 3DFX Voodoo 5  
+    D. nVidia GeForce 256 DDR  
+    Correct Answer: A. ATI Radeon 9700 Pro  
+    Explanation: The ATI Radeon 9700 Pro is highly regarded for high-end 3D gaming performance.
+    
+72. The AMD K6 3+ processor is associated with which platform?  
+    A. Socket 7  
+    B. Slot A  
+    C. Socket 5  
+    D. Slot 1  
+    Correct Answer: A. Socket 7  
+    Explanation: The AMD K6-3+ processor only fits a Socket 7 motherboard.
+    
+73. The VIA/Cyrix III Processor can be used in which platform?  
+    A. Socket 7  
+    B. Slot 1  
+    C. Slot A  
+    D. Socket A  
+    Correct Answer: A. Socket 7  
+    Explanation: The VIA/Cyrix III is compatible with Socket 7 boards.
+    
+74. Among the following, which motherboard manufacturer is the most popular?  
+    A. Asus  
+    B. Abit  
+    C. AOpen  
+    D. IWill  
+    Correct Answer: A. Asus  
+    Explanation: Asus is consistently ranked as one of the world's top motherboard manufacturers.
+    
+75. Which is the BEST type of RAM for an Intel Pentium 4 processor?  
+    A. Rambus  
+    B. SDRAM  
+    C. DDR SDRAM  
+    D. EDO/Fast-Page RAM  
+    Correct Answer: A. Rambus  
+    Explanation: Rambus (RDRAM) provides the highest performance for Pentium 4 when compared to other RAM types.
+    
+76. Why is the SHIFT key called "SHIFT"?  
+    A. Carry-over from typewriters using mechanical shifting for upper/lower case  
+    B. Named after a Latin word  
+    C. Used in hexadecimal ASCII table  
+    D. Bad pun  
+    Correct Answer: A. Carry-over from typewriters using mechanical shifting for upper/lower case  
+    Explanation: The term originated from typewriters which mechanically shifted print heads to type capital letters.
+    
+77. If 8-bit integer max value is 256 possible values, what is the highest value for 16-bit integer?  
+    A. 65,535  
+    B. 65,536  
+    C. 257  
+    D. 512  
+    Correct Answer: A. 65,535  
+    Explanation: A 16-bit integer can represent values from 0 to 65,535 (2^16−1).
+
+78. What does BASIC stand for?  
+    A. Beginner's All-purpose Symbolic Instruction Code  
+    B. Basically, it's just your basic computer language, so they named it BASIC.  
+    C. Binary Analysis System Interpretation Commandset  
+    D. Byte Arranging Software for Improved Coding  
+    Correct Answer: A. Beginner's All-purpose Symbolic Instruction Code  
+    Explanation: BASIC is an early, easy-to-learn programming language developed in the 1960s to enable beginners and non-technical users to write computer programs[1](https://en.wikipedia.org/wiki/BASIC)[2](https://techterms.com/definition/basic)[3](https://www.techtarget.com/whatis/definition/BASIC-Beginners-All-purpose-Symbolic-Instruction-Code)[5](https://www.britannica.com/technology/BASIC).
+    
+79. What does ASCII stand for?  
+    A. American Standard Code for Information Interchange  
+    B. Array of Simple Character Iteration Indices  
+    C. Another Stupid Character Identification Idea  
+    D. Alternate Source Code Image Improvement  
+    Correct Answer: A. American Standard Code for Information Interchange  
+    Explanation: ASCII is a standard coding scheme used to represent text in computers and communication equipment.
+    
+80. What type of access method does magnetic tape use?  
+    A. Sequential  
+    B. Direct  
+    C. Random  
+    D. All of the above  
+    Correct Answer: A. Sequential  
+    Explanation: Magnetic tape is accessed sequentially, meaning data is read or written in order from start to finish.
+    
+81. Processing refers to what?  
+    A. Processing strings of numbers and special symbols  
+    B. Processing string of only words  
+    C. String manipulation only  
+    D. None of the above  
+    Correct Answer: A. Processing strings of numbers and special symbols  
+    Explanation: Processing involves handling and manipulating strings composed of numbers, letters, and special characters.
+    
+82. What is the difference between memory and storage?  
+    A. Memory is temporary, storage is permanent  
+    B. Memory is slow, storage is fast  
+    C. Memory is permanent, storage is temporary  
+    D. All of the above  
+    Correct Answer: A. Memory is temporary, storage is permanent  
+    Explanation: Memory (like RAM) temporarily holds data for quick access, while storage (like hard drives) retains data permanently.
+    
+83. Which component contains the ROM, CPU, RAM, and expansion cards?  
+    A. Motherboard  
+    B. Hard disk  
+    C. Floppy disk  
+    D. All of the above  
+    Correct Answer: A. Motherboard  
+    Explanation: The motherboard is the main circuit board that holds the CPU, memory chips (RAM, ROM), and slots for expansion cards.
+    
+84. What is the language that a computer can understand and execute?  
+    A. Machine language  
+    B. System program  
+    C. Application software  
+    D. All of the above  
+    Correct Answer: A. Machine language  
+    Explanation: Machine language consists of binary instructions that the computer's processor directly executes.
+    
+85. Which device can directly input printed text?  
+    A. OCR (Optical Character Reader)  
+    B. MICR  
+    C. OMR  
+    D. All of the above  
+    Correct Answer: A. OCR  
+    Explanation: OCR devices scan and convert printed or handwritten text into digital form.
+    
+86. What does a floppy disk contain?  
+    A. Both circular tracks and sectors  
+    B. Circular tracks only  
+    C. Sectors only  
+    D. All of the above  
+    Correct Answer: A. Both circular tracks and sectors  
+    Explanation: Floppy disks are divided into tracks and sectors to organize data storage.
+    
+87. CD-ROM is a type of?  
+    A. None of these  
+    B. Magnetic memory  
+    C. Semiconductor memory  
+    D. Memory register  
+    Correct Answer: A. None of these  
+    Explanation: CD-ROMs use optical technology, not magnetic or semiconductor technology, to store data.
+    
+88. Actual execution of instructions in a computer takes place in?  
+    A. ALU (Arithmetic Logic Unit)  
+    B. Control Unit  
+    C. Storage unit  
+    D. All of the above  
+    Correct Answer: A. ALU  
+    Explanation: The ALU performs arithmetic and logic operations, carrying out instructions' execution.
+    
+89. Which is used as a primary storage device?  
+    A. PROM  
+    B. Magnetic tape  
+    C. Floppy disk  
+    D. None of the above  
+    Correct Answer: A. PROM  
+    Explanation: PROM is a type of read-only memory used as primary storage in some contexts.
+    
+90. From which device is information retrieved the fastest?  
+    A. Hard disk  
+    B. Floppy disk  
+    C. Magnetic tape  
+    D. All of the above  
+    Correct Answer: A. Hard disk  
+    Explanation: Hard disks provide faster data access speeds compared to floppy disks and magnetic tape.
+    
+91. An operating system is?  
+    A. A collection of software routines  
+    B. A collection of input-output devices  
+    C. A collection of hardware components  
+    D. All of the above  
+    Correct Answer: A. A collection of software routines  
+    Explanation: An operating system manages hardware and software resources through software routines.
+    
+92. An operating system?  
+    A. Provides a layered, user-friendly interface  
+    B. Links a program with its subroutines  
+    C. Enables programmers to create flowcharts  
+    D. All of the above  
+    Correct Answer: A. Provides a layered, user-friendly interface  
+    Explanation: The OS offers an interface to make computer use accessible to users.
+    
+93. Execution of multiple programs by a single CPU is?  
+    A. Multiprogramming  
+    B. Time sharing  
+    C. Multiprocessing  
+    D. None of the above  
+    Correct Answer: A. Multiprogramming  
+    Explanation: Multiprogramming allows one CPU to run multiple programs by managing CPU time efficiently.
+    
+94. What does modem stand for?  
+    A. Modulator demodulator  
+    B. Mainframe operating device memory  
+    C. A type of secondary memory  
+    D. All of the above  
+    Correct Answer: A. Modulator demodulator  
+    Explanation: A modem modulates and demodulates signals for communication over telephone lines or other media.
+    
+95. Typical data transfer rates in LANs are?  
+    A. Mega bits per second  
+    B. Kilo bits per second  
+    C. Bits per second  
+    D. All of the above  
+    Correct Answer: A. Mega bits per second  
+    Explanation: LANs generally offer transfer rates in the order of megabits per second (Mbps).
+    
+96. Ethernet uses which network topology?  
+    A. Bus topology  
+    B. Ring topology  
+    C. Mesh topology  
+    D. All of the above  
+    Correct Answer: A. Bus topology  
+    Explanation: Ethernet traditionally uses a bus topology for network connections.
+    
+97. Wide Area Networks (WANs) always require?  
+    A. High bandwidth communication source link  
+    B. High-speed processors  
+    C. Same type  
+    D. All of the above  
+    Correct Answer: A. High bandwidth communication source link  
+    Explanation: WANs require high bandwidth links for efficient communication across wide areas.
+    
+98. Typical bandwidth of optical fibers is?  
+    A. Order of GHz  
+    B. Order of KHz  
+    C. Order of Hz  
+    D. None of the above  
+    Correct Answer: A. Order of GHz  
+    Explanation: Optical fibers support very high bandwidths, typically in the gigahertz range.
+    
+99. For connecting many computers over a wide geographic area, which medium is efficient?  
+    A. Communications satellites  
+    B. Twisted pair lines  
+    C. Coaxial cables  
+    D. All of the above  
+    Correct Answer: D. All of the above  
+    Explanation: Various media including satellites, twisted pair, and coaxial cables are used for wide area networking.
+    
+100. Which topology is NOT broadcast type?  
+    A. Ring  
+    B. Star  
+    C. Bus  
+    D. None of the above  
+    Correct Answer: A. Ring  
+    Explanation: Ring topology passes data sequentially and is not broadcast to all nodes simultaneously.
+    
+101. What does "bug" mean?  
+    A. A logical error in a program  
+    B. A difficult syntax error in a program  
+    C. Documenting programs  
+    D. All of the above  
+    Correct Answer: A. A logical error in a program  
+    Explanation: A bug is generally an error or fault in software causing incorrect or unexpected results.
+    
+102. Which part of a machine-level instruction tells the CPU what action to perform?  
+    A. Operation code  
+    B. Operand  
+    C. Address  
+    D. All of the above  
+    Correct Answer: A. Operation code  
+    Explanation: The operation code (opcode) specifies the exact operation or command the CPU should execute.
+    
+103. Which of the following is NOT true about 4GL (Fourth Generation Language)?  
+    A. Many database management systems support 4GLs  
+    B. 4GL does not support a high level of screen interaction  
+    C. A 4GL is a software tool possibly written in a third generation language  
+    D. All of the above  
+    Correct Answer: B. 4GL does not support a high level of screen interaction  
+    Explanation: 4GLs are designed to support advanced screen interaction and rapid development, so statement B is false.
+    
+104. Which best describes the term "software"?  
+    A. Systems programs only  
+    B. Application programs only  
+    C. Both systems and application programs  
+    D. None of these  
+    Correct Answer: C. Both systems and application programs  
+    Explanation: Software includes all computer programs, encompassing both system software (like OS) and application software.
+    
+105. How is a translator best classified?  
+    A. Hardware component  
+    B. System software  
+    C. Application software  
+    D. None of these  
+    Correct Answer: B. System software  
+    Explanation: A translator (such as a compiler or interpreter) is system software that converts high-level code into machine code.
+    
+106. Which statement about an interpreter is NOT true?  
+    A. It analyzes each source statement every time it runs  
+    B. It is a kind of translator  
+    C. It generates an object program from the source program  
+    D. All of the above  
+    Correct Answer: C. It generates an object program from the source program  
+    Explanation: Interpreters translate and execute code line-by-line without producing a separate object program.
+    
+107. Which errors can a compiler detect?  
+    A. Syntax errors  
+    B. Semantic errors  
+    C. Logical errors  
+    D. All of the above  
+    Correct Answer: A. Syntax errors  
+    Explanation: Compilers can detect syntax and some semantic errors but cannot detect logical errors.
+    
+108. C is classified as:  
+    A. Assembly language  
+    B. Machine language  
+    C. A third generation high-level language  
+    D. None of these  
+    Correct Answer: C. A third generation high-level language  
+    Explanation: C is a high-level programming language designed for system and application programming.
+    
+109. A graph prepared by a computer is:  
+    A. Its output  
+    B. A hard copy  
+    C. A piece of information to use  
+    D. All of the above  
+    Correct Answer: A. Its output  
+    Explanation: A graph created by a computer represents output generated after data processing.
+    
+110. Which of these is NOT an input/output device?  
+    A. Speaker that beeps  
+    B. ALU  
+    C. Plotter  
+    D. Joystick  
+    Correct Answer: B. ALU  
+    Explanation: The ALU is part of the CPU and not an I/O device.
+    
+111. The communication line between the CPU, memory, and peripherals is called a:  
+    A. Bus  
+    B. Line  
+    C. Media  
+    D. All of the above  
+    Correct Answer: A. Bus  
+    Explanation: A bus is a common pathway for data transfer between computer components.
+    
+112. Memories that can only be read and not written to are called:  
+    A. ROM  
+    B. RAM  
+    C. PROM  
+    D. EPROM  
+    Correct Answer: A. ROM  
+    Explanation: Read-Only Memory (ROM) can only be read, not modified under normal operation.
+    
+113. An example of non-numerical data is:  
+    A. Employee address  
+    B. Examination score  
+    C. Bank balance  
+    D. All of the above  
+    Correct Answer: A. Employee address  
+    Explanation: Employee address is textual/non-numerical data; scores and balances are numerical.
+    
+114. One thousand bytes represent a:  
+    A. Kilobyte  
+    B. Megabyte  
+    C. Gigabyte  
+    D. None of the above  
+    Correct Answer: A. Kilobyte  
+    Explanation: A kilobyte is approximately 1,000 bytes.
+    
+115. The language a computer can understand and execute is called:  
+    A. Machine language  
+    B. Application software  
+    C. System program  
+    D. None of the above  
+    Correct Answer: A. Machine language  
+    Explanation: Machine language is the binary code directly executed by the computer's processor.
+    
+116. A step-by-step procedure used to solve a problem is called a:  
+    A. Algorithm  
+    B. Operating system  
+    C. Application program  
+    D. All of the above  
+    Correct Answer: A. Algorithm  
+    Explanation: An algorithm is a defined procedure for solving a computational or practical problem.
+    
+117. Which component contains ROM, CPU, RAM, and expansion cards?  
+    A. Motherboard  
+    B. Cache memory  
+    C. Hard disk  
+    D. All of the above  
+    Correct Answer: A. Motherboard  
+    Explanation: The motherboard houses the main processing and memory components and slots for expansion cards.
+    
+118. Which errors can a compiler detect?  
+    A. Syntax errors  
+    B. Semantic errors  
+    C. Logical errors  
+    D. All of the above  
+    Correct Answer: A. Syntax errors  
+    Explanation: Compilers detect syntax errors and some semantic errors but cannot detect logical errors.
+    
+119. A computer cannot "boot" without a:  
+    A. Loader  
+    B. Compiler  
+    C. Assembler  
+    D. Operating system  
+    Correct Answer: D. Operating system  
+    Explanation: The operating system is required to initialize hardware and load software at boot time.
+    
+120. WAN hardware includes:  
+    A. Multiplexers and routers  
+    B. EOF  
+    C. Bridger and modems  
+    D. None of the above  
+    Correct Answer: A. Multiplexers and routers  
+    Explanation: Wide area networks use devices like multiplexers and routers to manage data transmission.
+    
+121. Third generation computers:  
+    A. Used transistors instead of vacuum tubes  
+    B. Were first to use built-in error detecting devices  
+    C. Were first to use neural networks  
+    D. None of the above  
+    Correct Answer: A. Used transistors instead of vacuum tubes  
+    Explanation: The third generation of computers was characterized by the use of integrated circuits replacing transistors.
+    
+122. A Winchester disk is a:  
+    A. Disk stack  
+    B. Removable disk  
+    C. Flexible disk  
+    D. None of the above  
+    Correct Answer: A. Disk stack  
+    Explanation: Winchester disk refers to a fixed hard disk drive with multiple platters stacked together.
+    
+123. A precise definition of a computer is:  
+    A. An electronic device that accepts and processes data using stored instructions  
+    B. A device that carries out arithmetic operations  
+    C. A device that carries out logical functions  
+    D. A device presenting information on a VDU  
+    Correct Answer: A. An electronic device that accepts and processes data using stored instructions  
+    Explanation: This definition best describes a computer's function.
+    
+124. The Central Processing Unit:  
+    A. Controls all input, output, and processing  
+    B. Is operated from the control panel  
+    C. Is controlled by the input data  
+    D. Controls auxiliary storage  
+    Correct Answer: A. Controls all input, output, and processing  
+    Explanation: The CPU manages and controls the overall operation of the computer system.
+125. What does the computer principle GIGO stand for?  
+    A. Garbage in garbage out  
+    B. Garbage input good output  
+    C. Great instructions great output  
+    D. Good input good output  
+    Correct Answer: A. Garbage in garbage out  
+    Explanation: GIGO means if incorrect or poor quality data is entered, the output will also be incorrect or poor.
+    
+126. The term 'baud' measures:  
+    A. Memory capacity  
+    B. Speed of data transmission over communication lines  
+    C. Instruction execution time  
+    D. All of the above  
+    Correct Answer: B. Speed of data transmission over communication lines  
+    Explanation: Baud rate indicates how many signal units are sent per second in a communication channel.
+    
+127. A bootstrap is:  
+    A. A memory device  
+    B. A device that supports the computer  
+    C. An error correction method  
+    D. A small initialization program to start a computer  
+    Correct Answer: D. A small initialization program to start a computer  
+    Explanation: The bootstrap loads the operating system during the computer's startup process.
+    
+128. Which of the following is NOT hardware?  
+    A. Magnetic tape  
+    B. Printer  
+    C. Assembler  
+    D. VDU terminal  
+    Correct Answer: C. Assembler  
+    Explanation: An assembler is software that converts assembly language to machine code.
+    
+129. Identify the incorrect definition:  
+    A. EDP stands for Electronic Data Processing  
+    B. COBOL is a language used for business data processing  
+    C. Control unit is the heart of a computer  
+    D. Access time means time to access the output  
+    Correct Answer: D. Access time means time to access the output  
+    Explanation: Access time refers to the time needed to retrieve data from storage, not output access.
+    
+130. A terminal is:  
+    A. A point where data enters or leaves the computer  
+    B. A device that supplies power to the computer  
+    C. The last instruction in a program  
+    D. Any input/output device  
+    Correct Answer: A. A point where data enters or leaves the computer  
+    Explanation: Terminals are interfaces for inputting or outputting data to/from a computer.
+    
+131. Multiple choice exam answer sheets can be automatically evaluated by:  
+    A. Optical Character Reader (OCR)  
+    B. Optical Mark Reader (OMR)  
+    C. Magnetic tape reader  
+    D. Magnetic ink character reader (MICR)  
+    Correct Answer: B. Optical Mark Reader (OMR)  
+    Explanation: OMR detects marks on answer sheets to automatically grade multiple choice tests.
+    
+132. An operating system:  
+    A. Is not required on large computers  
+    B. Is always supplied with the computer  
+    C. Consists of programs that help operate the computer  
+    D. Is always supplied with BASIC  
+    Correct Answer: C. Consists of programs that help operate the computer  
+    Explanation: The operating system manages hardware and software resources to run the computer.
+    
+133. Which device offers the fastest access?  
+    A. Direct access from magnetic tape  
+    B. Direct access from cassette tape  
+    C. Direct access from floppy disk  
+    D. Direct access from hard disk  
+    Correct Answer: D. Direct access from hard disk  
+    Explanation: Hard disks provide faster random access compared to tapes and floppy disks.
+    
+134. Retaining data for future use is called:  
+    A. Reading  
+    B. Storing  
+    C. Writing  
+    D. Coding  
+    Correct Answer: B. Storing  
+    Explanation: Storing is the act of saving data to a storage medium.
+    
+135. Correcting a file immediately after input of a transaction exemplifies:  
+    A. On-line updating  
+    B. Batching  
+    C. Sorting  
+    D. Off-line updating  
+    Correct Answer: A. On-line updating  
+    Explanation: On-line updating makes changes to data immediately as transactions occur.
+    
+136. Magnetic tapes are good for:  
+    A. Backup and high-volume data  
+    B. Backup and low-volume data  
+    C. Storing original low-volume data  
+    D. Storing original high-volume data  
+    Correct Answer: A. Backup and high-volume data  
+    Explanation: Magnetic tapes are suited for high-capacity backups and archival storage.
+    
+137. Which of the following is a computer code?  
+    A. EPROM  
+    B. JAVA  
+    C. EBCDIC  
+    D. All of the above  
+    Correct Answer: D. All of the above  
+    Explanation: EPROM is a type of memory, Java is a programming language, and EBCDIC is a character encoding; all related to computing codes.
+    
+138. Data coded in 8-bit units is called a:  
+    A. Byte  
+    B. K  
+    C. Field  
+    D. Word  
+    Correct Answer: A. Byte  
+    Explanation: A byte typically consists of 8 bits and is a standard unit of data.
+    
+139. A half adder is a logic circuit that adds how many digits at a time?  
+    A. One  
+    B. Two  
+    C. Three  
+    D. Zero  
+    Correct Answer: A. One  
+    Explanation: A half adder adds two single binary digits (bits), producing a sum and a carry.
+    
+140. In 1's complement arithmetic, the number subtracted from another is called:  
+    A. Subtrahend  
+    B. Minuend  
+    C. Carry  
+    D. All of the above  
+    Correct Answer: A. Subtrahend  
+    Explanation: The subtrahend is the number being subtracted in subtraction operations.
+    
+141. In 2's complement arithmetic, the number subtracted from another is called:  
+    A. Subtrahend  
+    B. Minuend  
+    C. Carry  
+    D. All of the above  
+    Correct Answer: A. Subtrahend  
+    Explanation: Similar to 1's complement, the subtrahend is the value subtracted.
+    
+142. In 2's complement arithmetic, the number subtracted from another is called:  
+    A. Subtrahend  
+    B. Minuend  
+    C. Carry  
+    D. All of the above  
+    Correct Answer: A. Subtrahend  
+    Explanation: The consistent term for the number being subtracted is subtrahend.
+    
+143. Devices used to convert one number system into another are:  
+    A. Encoder  
+    B. Half adder  
+    C. Logic gate  
+    D. Full adder  
+    Correct Answer: A. Encoder  
+    Explanation: Encoders convert data from one code or number system to another.
+    
+144. Devices used to convert one number system into another are called:  
+    A. Decoder  
+    B. Logic gate  
+    C. Half adder  
+    D. Full adder  
+    Correct Answer: A. Decoder  
+    Explanation: Decoders translate encoded data to a different numerical or signal format.
+    
+145. What does a multiplexer mean?  
+    A. Many inputs to one output  
+    B. One input to many outputs  
+    C. Many inputs to many outputs  
+    D. None of the above  
+    Correct Answer: A. Many inputs to one output  
+    Explanation: A multiplexer selects one input line out of many for output.
+    
+146. Another name for a multiplexer is:  
+    A. Adder  
+    B. Demux  
+    C. Mux  
+    D. Subtracter  
+    Correct Answer: C. Mux  
+    Explanation: "Mux" is short for multiplexer.
+    
+147. ASCII code is a ______ bit code.  
+    A. 7  
+    B. 8  
+    C. 1  
+    D. 9  
+    Correct Answer: A. 7  
+    Explanation: ASCII uses 7 bits to represent each character.
+    
+148. Decimal numbers are converted to excess-3 code by adding:  
+    A. 3  
+    B. 4  
+    C. 2  
+    D. 7  
+    Correct Answer: A. 3  
+    Explanation: Excess-3 code is obtained by adding 3 to each decimal digit.
+    
+149. What is 110 + 110 in binary?  
+    A. 1100 (Decimal 12)  
+    B. 0  
+    C. 1  
+    D. 2  
+    Correct Answer: A. 1100  
+    Explanation: 110 (6) plus 110 (6) equals 1100 (12) in binary.
+    
+150. What is 12 + 12?  
+    A. 24  
+    B. 1  
+    C. 0  
+    D. 2  
+    Correct Answer: A. 24  
+    Explanation: 12 plus 12 is 24 in decimal.
+    
+151. Digital systems most commonly operate on which number system?  
+    A. Binary  
+    B. Decimal  
+    C. Octal  
+    D. Hexadecimal  
+    Correct Answer: A. Binary  
+    Explanation: Digital electronics use the binary (base-2) number system for data representation.
+152. The symbol used to indicate a point where a decision must be made is a diamond shape, known as the decision symbol.  
+    A. Decision  
+    B. Connector  
+    C. Processing  
+    D. Terminal  
+    Correct Answer: A. Decision  
+    Explanation: In flowcharts, a diamond represents a decision point where the process branches based on conditions like Yes/No or True/False outcomes[1](https://www.figma.com/resource-library/flowchart-symbols/)[2](https://venngage.com/blog/flowchart-symbols/)[3](https://www.gliffy.com/blog/guide-to-flowchart-symbols)[4](https://miro.com/flowchart/symbols/)[5](https://slickplan.com/diagram/symbols)[6](https://www.smartdraw.com/flowchart/flowchart-symbols.htm).
+    
+153. Windows 98 is an:  
+    A. Operating System  
+    B. Graphics System  
+    C. Drawing System  
+    D. Processing System  
+    Correct Answer: A. Operating System  
+    Explanation: Windows 98 is a graphical operating system developed by Microsoft.
+    
+154. A common network topology is the:  
+    A. Star  
+    B. Bus  
+    C. Tree  
+    D. Ring  
+    Correct Answer: A. Star  
+    Explanation: The star topology is widely used in networking where nodes are connected to a central hub.
+    
+155. A flip-flop has how many stable states?  
+    A. Two  
+    B. Five  
+    C. Four  
+    D. Three  
+    Correct Answer: A. Two  
+    Explanation: Flip-flops are bistable devices with two stable states used for storing binary data.
+    
+156. A flip-flop is also called:  
+    A. Bistable  
+    B. Tri stable  
+    C. Stable  
+    D. Not stable  
+    Correct Answer: A. Bistable  
+    Explanation: Flip-flops have two stable states, making them bistable devices.
+    
+157. The number system we use daily is the:  
+    A. Decimal  
+    B. Octal  
+    C. Hexadecimal  
+    D. Binary  
+    Correct Answer: A. Decimal  
+    Explanation: The decimal system is base 10 and is used in everyday life.
+    
+158. The binary system has base:  
+    A. 2  
+    B. 8  
+    C. 10  
+    D. 16  
+    Correct Answer: A. 2  
+    Explanation: Binary is a base-2 numbering system consisting of 0 and 1.
+    
+159. The octal number system has base:  
+    A. 8  
+    B. 2  
+    C. 10  
+    D. None of these  
+    Correct Answer: A. 8  
+    Explanation: Octal is a base-8 system using digits 0 to 7.
+    
+160. The decimal number system has base:  
+    A. 10  
+    B. 8  
+    C. 16  
+    D. 2  
+    Correct Answer: A. 10  
+    Explanation: Decimal uses ten digits (0-9).
+    
+161. The hexadecimal number system has base:  
+    A. 16  
+    B. 10  
+    C. 8  
+    D. 2  
+    Correct Answer: A. 16  
+    Explanation: Hexadecimal is base 16, using digits 0-9 and letters A-F.
+    
+162. The hexadecimal number system has how many symbols?  
+    A. 16  
+    B. 12  
+    C. 15  
+    D. 10  
+    Correct Answer: A. 16  
+    Explanation: Hexadecimal uses 16 symbols: 0-9 and A-F.
+    
+163. The octal number system has how many symbols?  
+    A. 8  
+    B. 10  
+    C. 15  
+    D. 16  
+    Correct Answer: A. 8  
+    Explanation: Octal uses 8 symbols (0 to 7).
+    
+164. The binary number system has how many symbols?  
+    A. 2  
+    B. 10  
+    C. 15  
+    D. 16  
+    Correct Answer: A. 2  
+    Explanation: Binary uses 2 symbols: 0 and 1.
+    
+165. The decimal number system has how many symbols?  
+    A. 10  
+    B. 15  
+    C. 16  
+    D. 2  
+    Correct Answer: A. 10  
+    Explanation: Decimal uses 10 symbols (0-9).
+    
+166. What is the binary equivalent of (64)10?  
+    A. 1000000  
+    B. 11000000  
+    C. 1100000  
+    D. 1100010  
+    Correct Answer: A. 1000000  
+    Explanation: Decimal 64 is represented in binary as 1000000.
+    
+167. The two main types of main memory are:  
+    A. ROM and RAM  
+    B. Random and Sequential  
+    C. Primary and Secondary  
+    D. All of the above  
+    Correct Answer: A. ROM and RAM  
+    Explanation: Main memory consists of Read Only Memory (ROM) and Random Access Memory (RAM).
+    
+168. When data is entered into a memory location, what happens?  
+    A. It erases the previous content  
+    B. It adds to existing content  
+    C. It changes the address  
+    D. It is not stored if data exists  
+    Correct Answer: A. It erases the previous content  
+    Explanation: New data overwrites existing data at the memory location.
+    
+169. A storage area to compensate for speed differences between units is called:  
+    A. Buffer  
+    B. Memory  
+    C. Accumulator  
+    D. Address  
+    Correct Answer: A. Buffer  
+    Explanation: A buffer temporarily stores data to synchronize data transfer between devices operating at different speeds.
+    
+170. Locating a data item for storage is called:  
+    A. Fetch  
+    B. Field  
+    C. Feed  
+    D. Database  
+    Correct Answer: A. Fetch  
+    Explanation: Fetch refers to retrieving or locating data from memory.
+    
+171. Time during which a job is processed by the computer is called:  
+    A. Execution time  
+    B. Delay time  
+    C. Real time  
+    D. Down time  
+    Correct Answer: A. Execution time  
+    Explanation: Execution time is the actual time spent processing a task.
+    
+172. A feature of a resident package with a directly accessible appointment calendar is:  
+    A. Memory  
+    B. CPU  
+    C. ALU  
+    D. Buffer  
+    Correct Answer: A. Memory  
+    Explanation: Memory allows quick access to features like an appointment calendar in resident software.
+    
+173. The term gigabyte refers to:  
+    A. 1024 megabytes  
+    B. 1024 kilobytes  
+    C. 1024 bytes  
+    D. 1024 gigabytes  
+    Correct Answer: A. 1024 megabytes  
+    Explanation: One gigabyte is equal to 1024 megabytes.
+    
+174. Which of the following processors uses RISC technology?  
+    A. PowerPC  
+    B. 486dx  
+    C. 486SX  
+    D. 6340  
+    Correct Answer: A. PowerPC  
+    Explanation: PowerPC processors are based on Reduced Instruction Set Computing (RISC) architecture.
+    
+175. The two major types of computer chips are:  
+    A. Primary memory chip and microprocessor chip  
+    B. External memory chip  
+    C. Microprocessor chip  
+    D. None of the above  
+    Correct Answer: A. Primary memory chip and microprocessor chip  
+    Explanation: These are fundamental chip types in computers.
+    
+176. Compared to secondary memory, primary memory is:  
+    A. Fast  
+    B. Large  
+    C. Cheap  
+    D. Slow  
+    Correct Answer: A. Fast  
+    Explanation: Primary memory (RAM) provides faster data access than secondary storage.
+    
+177. Which of the following is a method to access secondary memory?  
+    A. Random access  
+    B. Action method  
+    C. Transfer method  
+    D. Density method  
+    Correct Answer: A. Random access  
+    Explanation: Secondary memory can be accessed randomly depending on the device.
+    
+178. Which memory allows simultaneous read and write operations?  
+    A. RAM  
+    B. ROM  
+    C. EPROM  
+    D. None of these  
+    Correct Answer: A. RAM  
+    Explanation: RAM supports both reading and writing data simultaneously.
+    
+179. Which memory type has the shortest access times?  
+    A. Cache memory  
+    B. Magnetic bubble memory  
+    C. Magnetic core memory  
+    D. RAM  
+    Correct Answer: A. Cache memory  
+    Explanation: Cache memory has very fast access times compared to other memory types.
+    
+180. A set of information that defines the status of resources allocated to a process is called:  
+    A. Process control  
+    B. ALU  
+    C. Register Unit  
+    D. Process description  
+    Correct Answer: D. Process description  
+    Explanation: Process description includes all information that specifies the current state and resource usage for a process.
+    
+181. Any method for controlling access to or use of memory is known as:  
+    A. Memory protection  
+    B. Memory map  
+    C. Memory management  
+    D. Memory instruction  
+    Correct Answer: A. Memory protection  
+    Explanation: Memory protection restricts unauthorized access or misuse of memory areas.
+    
+182. A type of core store with lower access time than working store devices in the same processor is called:  
+    A. Fast core  
+    B. Core memory  
+    C. Address register  
+    D. Buffer  
+    Correct Answer: A. Fast core  
+    Explanation: Fast core memory has shorter access times, improving processor performance.
+    
+183. A disk storage medium consisting of a single rigid magnetic disk permanently assembled is a:  
+    A. Fixed disk  
+    B. Card reader  
+    C. Disk cartridge  
+    D. Card punch  
+    Correct Answer: A. Fixed disk  
+    Explanation: Fixed disks are hard drives with a permanently enclosed magnetic platter.
+    
+184. A memory capable of determining whether a given datum is contained at one of its addresses is called:  
+    A. CAM (Content Addressable Memory)  
+    B. ROM  
+    C. PROM  
+    D. RAM  
+    Correct Answer: A. CAM  
+    Explanation: CAM allows data retrieval by content rather than by address.
+    
+185. A method of implementing a memory management system is:  
+    A. Buddy system  
+    B. Bridgeware  
+    C. Broadband coaxial system  
+    D. All of the above  
+    Correct Answer: A. Buddy system  
+    Explanation: The buddy system is a dynamic memory allocation technique used in operating systems.
+    
+186. A plastic card similar to a credit card but containing memory and a microprocessor embedded within is called a:  
+    A. Chip card  
+    B. Card punch  
+    C. Magnetic tape  
+    D. Punched paper tape  
+    Correct Answer: A. Chip card  
+    Explanation: Chip cards (smart cards) integrate a microprocessor for data processing and storage.
+    
+187. The use of spooler programs and/or ______ hardware allows PC users to process data simultaneously while printing:  
+    A. Buffer  
+    B. CPU  
+    C. Registry mails  
+    D. Memory  
+    Correct Answer: A. Buffer  
+    Explanation: Buffers temporarily store print data, enabling concurrent processing and printing.
+    
+188. Chips that can be reprogrammed using special external equipment are:  
+    A. PROM  
+    B. ROM  
+    C. SAM  
+    D. RAM  
+    Correct Answer: A. PROM  
+    Explanation: Programmable ROM (PROM) chips can be programmed once after manufacturing.
+    
+189. An interface electronic circuit used to connect I/O devices to a computer’s CPU or _____ is a:  
+    A. Buffer  
+    B. ALU  
+    C. Register  
+    D. Memory  
+    Correct Answer: A. Buffer  
+    Explanation: Buffers act as intermediaries facilitating communication between I/O devices and the CPU or memory.
+    
+190. Which term is used to describe RAM?  
+    A. All of the above (Dynamic RAM, Static RAM, Video RAM)  
+    B. Dynamic RAM (DRAM)  
+    C. Static RAM (SRAM)  
+    D. Video RAM (VRAM)  
+    Correct Answer: A. All of the above  
+    Explanation: RAM includes various types such as DRAM, SRAM, and VRAM, serving different functions.
+    
+191. The type of memory for information that does not change on your computer is:  
+    A. ROM  
+    B. RAM  
+    C. ERAM  
+    D. RW/RAM  
+    Correct Answer: A. ROM  
+    Explanation: ROM stores permanent data and instructions that remain unchanged.
+    
+192. A typical business personal computer would have approximately:  
+    A. 256 KB of RAM  
+    B. 4 KB  
+    C. 64 KB  
+    D. 16 KB  
+    Correct Answer: A. 256 KB  
+    Explanation: Older business PCs commonly had around 256 KB RAM for operation.
+    
+193. Memory used to store programs and data currently processed by the CPU is:  
+    A. Internal memory  
+    B. Mass memory  
+    C. Non-volatile memory  
+    D. PROM  
+    Correct Answer: A. Internal memory  
+    Explanation: Internal memory (RAM) holds active data and instructions during processing.
+    
+194. Which of the following is a secondary memory device?  
+    A. Disk  
+    B. Keyboard  
+    C. ALU  
+    D. All of the above  
+    Correct Answer: A. Disk  
+    Explanation: Disks provide secondary (non-volatile) storage, unlike input or processing units.
+    
+195. The difference between memory and storage is that memory is ______ and storage is ______:  
+    A. Temporary, permanent  
+    B. Permanent, temporary  
+    C. Slow, fast  
+    D. All of the above  
+    Correct Answer: A. Temporary, permanent  
+    Explanation: Memory (RAM) holds data temporarily, storage devices retain data permanently.
+    
+196. The register used to keep track of the address of the next instruction in memory is the:  
+    A. Program counter  
+    B. Memory address register  
+    C. Memory data register  
+    D. Instruction register  
+    Correct Answer: A. Program counter  
+    Explanation: The program counter stores the address of the next instruction to execute.
+    
+197. How many address lines are needed to address each memory location in a 2048 x 4 memory chip?  
+    A. 11  
+    B. 10  
+    C. 12  
+    D. 8  
+    Correct Answer: A. 11  
+    Explanation: 2048 locations require 11 address lines (2^11 = 2048).
+    
+198. Memory programmed at manufacture time is called:  
+    A. ROM  
+    B. PROM  
+    C. EPROM  
+    D. RAM  
+    Correct Answer: A. ROM  
+    Explanation: ROM is programmed during manufacturing and is non-volatile.
+    
+199. Registers partially visible to users and used to hold conditional information are called:  
+    A. Flags  
+    B. General purpose registers  
+    C. Memory address registers  
+    D. Program counter  
+    Correct Answer: A. Flags  
+    Explanation: Flags store condition codes, such as zero or carry, after operations.
+    
+200. The two basic types of record access methods are:  
+    A. Sequential and random  
+    B. Sequential and indexed  
+    C. Online and real time  
+    D. Direct and immediate  
+    Correct Answer: A. Sequential and random  
+    Explanation: Records can be accessed either one after another (sequential) or directly (random).
+    
+201. Which memory type requires refresh?  
+    A. DRAM  
+    B. SRAM  
+    C. ROM  
+    D. All of the above  
+    Correct Answer: A. DRAM  
+    Explanation: DRAM cells lose charge quickly and require periodic refreshing.
+    
+202. Access time is defined as:  
+    A. Seek time plus latency time  
+    B. Seek time  
+    C. Latency time  
+    D. Seek time minus latency time  
+    Correct Answer: A. Seek time plus latency time  
+    Explanation: Access time is the total delay before data transfer, including seek and latency times.
+203. What is seek time?  
+    A. The time taken to move the read/write head to the correct cylinder  
+    B. The time to position the head over the correct sector  
+    C. The time to position the head over the correct track  
+    D. None of the above  
+    Correct Answer: A. The time taken to move the read/write head to the correct cylinder  
+    Explanation: Seek time refers to how long it takes for a disk drive's read/write head to reach the cylinder containing the desired data track.
+    
+204. What is a name or number used to identify a storage location in devices called?  
+    A. Byte  
+    B. Record  
+    C. All of the above  
+    D. Address  
+    Correct Answer: D. Address  
+    Explanation: An address is used to uniquely identify a specific storage location in memory or devices.
+    
+205. Which register is loaded with the contents of the memory location pointed to by the Program Counter (PC)?  
+    A. Memory address register  
+    B. Instruction register  
+    C. Memory data register  
+    D. Program counter  
+    Correct Answer: B. Instruction register  
+    Explanation: The instruction register is loaded with the instruction fetched from the memory location addressed by the program counter.
+    
+206. Codes made up of bars or lines of varying widths or lengths that a computer can read are called:  
+    A. Bar code  
+    B. ASCII code  
+    C. Magnetic tape  
+    D. OCR scanner  
+    Correct Answer: A. Bar code  
+    Explanation: Bar codes are machine-readable codes represented by various width bars and spaces.
+    
+207. A ___ represents approximately one billion memory locations.  
+    A. Kilobyte  
+    B. Gigabyte  
+    C. Megabyte  
+    D. Terabyte  
+    Correct Answer: B. Gigabyte  
+    Explanation: A gigabyte equals roughly one billion bytes or memory locations.
+    
+208. In a database, which fields store numbers used for calculations?  
+    A. Next  
+    B. Key  
+    C. Alphanumeric  
+    D. Numeric  
+    Correct Answer: D. Numeric  
+    Explanation: Numeric fields in a database store numbers that can be used in mathematical operations.
+    
+209. What is a program that makes a computer easier to use called?  
+    A. Utility  
+    B. Application  
+    C. Operating system  
+    D. Network  
+    Correct Answer: A. Utility  
+    Explanation: Utility programs provide functions that help manage, protect, or maintain a computer, making it easier to use.
+    
+210. Storage that retains its data after power is switched off is called:  
+    A. Non-volatile storage  
+    B. Volatile storage  
+    C. Sequential storage  
+    D. Direct storage  
+    Correct Answer: A. Non-volatile storage  
+    Explanation: Non-volatile storage, such as hard drives or SSDs, keeps data even when power is lost.
+    
+211. Which of the following is the largest unit of storage?  
+    A. KB  
+    B. GB  
+    C. MB  
+    D. TB  
+    Correct Answer: D. TB  
+    Explanation: A terabyte (TB) is larger than a kilobyte (KB), megabyte (MB), or gigabyte (GB).
+    
+212. Who proposed the concept of the stored program?  
+    A. John Neumann  
+    B. Daniel Thomas  
+    C. Charles Babbage  
+    D. Howard Aiken  
+    Correct Answer: A. John Neumann  
+    Explanation: John von Neumann introduced the concept of storing programs in memory for execution by computers.
+    
+213. Which of the following refers to the memory in your computer?  
+    A. RAM  
+    B. USB  
+    C. DSL  
+    D. LAN  
+    Correct Answer: A. RAM  
+    Explanation: RAM (Random Access Memory) is the main memory used for processing tasks in a computer.
+
+
+-----
+
+
+#### **Topic: Computer Hardware Basics - Input Devices (Keyboard, Mouse, Scanner)**
+5. When several users access a main computer simultaneously, what is necessary?
+    A. Terminal
+    B. Light pen
+    C. Mouse
+    D. Digitizer
+    E. None of these
+Correct Answer: A. Terminal
+Explanation: Terminals enable multiple users to interact with a central computer in a multi-user environment.
+
+6. Multi-user computing systems save small businesses money by connecting several:
+    A. Dumb terminals
+    B. Workstations
+    C. Mainframes
+    D. Personal computers
+    E. None of these
+Correct Answer: A. Dumb terminals
+Explanation: Dumb terminals connected to a single processor permit multiple users with lower cost, as hardware resources are shared.
+
+7. What does a dumb terminal possess?
+    A. A keyboard and display
+    B. Extensive memory
+    C. Independent processing ability
+    D. Embedded microprocessor
+    E. None of these
+Correct Answer: A. A keyboard and display
+Explanation: A dumb terminal consists of only input and output devices like a screen and keyboard and lacks processing power.
+
+8. To make a laptop function as a desktop by connecting it to a monitor and other hardware, which accessory is used?
+    A. Docking station
+    B. Bay
+    C. Network
+    D. Port
+    E. None of these
+Correct Answer: A. Docking station
+Explanation: A docking station turns a notebook into a desktop by offering connectivity for displays and peripherals.
+
+9. Terminals are required for which computing scenarios?
+    A. Real time, time-sharing, and message switching
+    B. Real-time, distributed processing, and management inquiry
+    C. Real-time, batch processing, and time-sharing
+    D. Real time, time-sharing, and distributed message processing
+    E. None of the above
+Correct Answer: D. Real time, time-sharing, and distributed message processing
+Explanation: Terminals provide input/output in scenarios involving real-time, distributed, or shared access.
+
+10. A data terminal operates as a(n):
+    A. Sensor
+    B. Effector
+    C. Both A and B
+    D. Neither A nor B
+    E. None of the above
+Correct Answer: C. Both A and B
+Explanation: Data terminals may both send (effector) and receive (sensor) data.
+
+---
+
+#### **Topic: Computer Hardware Basics - Storage Devices (HDD, SSD, Optical, Flash)**
+8. In computer parlance, USB stands for:
+    A. Universal Serial Bus
+    B. Universal Security Block
+    C. United Service Block
+    D. Ultra Serial Block
+    E. None of these
+Correct Answer: A. Universal Serial Bus
+Explanation: USB is the industry standard for connecting peripherals and transferring data.
+
+---
+
+#### **Topic: Computer Hardware Basics - CPU and Its Components (ALU, CU, Registers)**
+26. Which computer component allows connection of external devices?
+    A. RAM
+    B. Ports
+    C. ROM
+    D. Keyboard
+Correct Answer: B. Ports
+[cite_start]Explanation: Ports on the motherboard enable peripherals like USBs and monitors to connect. [cite: 208]
+
+27. How is a computer’s processing speed typically measured?
+    A. Clock Speed
+    B. Response Time
+    C. Frequency
+    D. Access Speed
+Correct Answer: A. Clock Speed
+[cite_start]Explanation: Clock speed reflects the number of cycles a processor completes in one second, indicating performance. [cite: 242]
+
+28. What does the 'A' in AGP (used in motherboards) stand for?
+    A. Accelerated
+    B. Advanced
+    C. Automated
+    D. Asynchronous
+Correct Answer: A. Accelerated
+[cite_start]Explanation: AGP means Accelerated Graphics Port, a high-speed point-to-point channel for attaching graphics cards. [cite: 302]
+
+---
+
+#### **Topic: Computer Hardware Basics - Memory Types: Primary vs. Secondary vs. Cache**
+39. What part of a computer temporarily holds data before processing?
+    A. Motherboard
+    B. Memory
+    C. Peripherals
+    D. CPU
+Correct Answer: B. Memory
+[cite_start]Explanation: Memory acts as a holding area for active tasks and data during operations. [cite: 226, 227]
+
+40. Where is an open document temporarily stored while editing?
+    A. CD-ROM
+    B. RAM
+    C. ROM
+    D. CPU
+Correct Answer: B. RAM
+[cite_start]Explanation: RAM temporarily stores active documents for faster access during work sessions. [cite: 236]
+
+41. Which of these is a type of semiconductor memory?
+    A. RAM
+    B. CD-ROM
+    C. EEPROM
+    D. ROM
+Correct Answer: A. RAM
+[cite_start]Explanation: RAM (Random Access Memory) stores active processes and is built using semiconductor technology. [cite: 256]
+
+42. How many types of semiconductor memory are typically used in computers?
+    A. Two
+    B. Five
+    C. More than five
+    D. Three
+Correct Answer: A. Two
+[cite_start]Explanation: The two common types are RAM (volatile) and ROM (non-volatile). [cite: 270]
+
+48. What stores frequently accessed data to speed up processing?
+    A. Cache Memory
+    B. RAM
+    C. ROM
+    D. Hard Disk
+Correct Answer: A. Cache Memory
+[cite_start]Explanation: Cache memory is ultra-fast storage located close to the CPU for active data. [cite: 282]
+
+---
+
+#### **Topic: Computer Hardware Basics - Storage Devices (HDD, SSD, Optical, Flash)**
+3. What does the 'S' stand for in USB?
+    A. Simplified
+    B. Sorted
+    C. Serial
+    D. Specification
+Correct Answer: C. Serial
+[cite_start]Explanation: USB stands for Universal Serial Bus, where “Serial” indicates data transmission one bit at a time. [cite: 171]
+
+4. What is the full form of WORM in data storage technology?
+    A. Write Only, Read Mode
+    B. Write Over, Read More
+    C. Write Once, Read Many
+    D. Write Out, Read Many
+Correct Answer: C. Write Once, Read Many
+[cite_start]Explanation: WORM devices allow data to be written once but accessed multiple times, useful for archiving. [cite: 174, 175]
+
+5. What is the storage capacity of a single-layer Blu-ray disc?
+    A. 25 GB
+    B. 50 GB
+    C. 75 GB
+    D. 40 GB
+Correct Answer: A. 25 GB
+[cite_start]Explanation: A single-layer Blu-ray disc can hold up to 25 gigabytes of data. [cite: 272, 273]
+
+6. Which is an example of flash memory?
+    A. Hard Disk Drive
+    B. RAM
+    C. Pen Drive
+    D. Floppy Disk Drive
+Correct Answer: C. Pen Drive
+[cite_start]Explanation: Flash memory retains data without power and is commonly used in USB drives like pen drives. [cite: 303]
+
+---
+
+#### **Topic: Computer Hardware Basics - Input Devices (Keyboard, Mouse, Scanner)**
+22. Which device is used to digitize physical documents or images?
+    A. Scanner
+    B. Plotter
+    C. Keyboard
+    D. OMR
+Correct Answer: A. Scanner
+[cite_start]Explanation: Scanners convert hard copies of text or images into digital formats. [cite: 201, 202]
+
+23. Which key is not present on standard PC keyboards?
+    A. Ctrl
+    B. Alt
+    C. Shift
+    D. Turn
+Correct Answer: D. Turn
+[cite_start]Explanation: “Turn” is not a recognized key; [cite: 213]
+
+24. What does the 'M' stand for in OMR technology?
+    A. Manager
+    B. Multiple
+    C. Machine
+    D. Mark
+Correct Answer: D. Mark
+[cite_start]Explanation: OMR means Optical Mark Recognition, identifying marked responses on forms and tests. [cite: 308]
+
+---
+
+#### **Topic: Computer Hardware Basics - Output Devices (Monitor, Printer, Plotter)**
+7. Identify the item that is not an input device.
+    A. Microphone
+    B. Keyboard
+    C. Light Pen
+    D. Plotter
+Correct Answer: D. Plotter
+[cite_start]Explanation: A plotter is an output device used for printing vector graphics. [cite: 177]
+
+8. Which printer applies images by melting ink before printing?
+    A. LED Printer
+    B. Solid Ink Printer
+    C. Impact Printer
+    D. Non-Impact Printer
+Correct Answer: B. Solid Ink Printer
+[cite_start]Explanation: Solid ink printers use solid blocks of ink that are melted to produce vivid prints. [cite: 278]
+
+9. Inkjet printers fall under which category?
+    A. Impact Printer
+    B. Non-Impact Printer
+    C. Drum Printer
+    D. Band Printer
+Correct Answer: B. Non-Impact Printer
+[cite_start]Explanation: Inkjet printers spray ink without striking the paper, hence non-impact. [cite: 281]
+
+---
+
+ * Which component is often referred to as the "brain" of the computer, responsible for executing instructions and performing calculations?
+   A) RAM
+   B) Hard Drive
+   C) CPU (Central Processing Unit)
+   D) GPU (Graphics Processing Unit)
+   Correct Answer: C
+   Explanation: The CPU is the primary component of a computer that processes instructions. It acts as the command center, performing all the tasks specified by the user's programs, which is why it is commonly called the "brain" of the computer.
+ * Which part of the CPU is responsible for performing all mathematical calculations and logical comparisons? 🧮
+   A) Control Unit (CU)
+   B) Register
+   C) Memory Management Unit (MMU)
+   D) Arithmetic Logic Unit (ALU)
+   Correct Answer: D
+   Explanation: The Arithmetic Logic Unit (ALU) is a fundamental digital circuit within the CPU. Its primary function is to handle all arithmetic operations (like addition and subtraction) and logical operations (like AND, OR, and NOT).
+ * What is the function of the Control Unit (CU) within the CPU?
+   A) To store data for quick access
+   B) To perform mathematical calculations
+   C) To direct the flow of data and instructions
+   D) To render graphical images
+   Correct Answer: C
+   Explanation: The Control Unit (CU) acts like a traffic director for the CPU. It fetches instructions from memory, decodes them, and then directs the other parts of the computer system to execute them in the correct sequence.
+ * What are registers in the context of a CPU?
+   A) Large, long-term storage units
+   B) Small, extremely fast memory locations within the CPU
+   C) The physical sockets on the motherboard
+   D) A type of secondary storage
+   Correct Answer: B
+   Explanation: Registers are the fastest type of memory available in a computer, located directly inside the CPU. They are small in size and are used to temporarily hold data and instructions that the CPU is currently processing.
+ * The clock speed of a CPU, which indicates how many instructions it can process per second, is typically measured in:
+   A) Gigabytes (GB)
+   B) Megabits per second (Mbps)
+   C) Dots per inch (DPI)
+   D) Gigahertz (GHz)
+   Correct Answer: D
+   Explanation: Gigahertz (GHz) is the unit of measurement for a CPU's clock speed. A higher GHz value means the CPU can execute more instruction cycles per second, generally leading to faster performance. For example, a 3.0 GHz CPU performs 3 billion cycles per second.
+Memory Types
+ * Which type of memory is considered volatile, meaning its contents are erased when the computer loses power? 🔌
+   A) ROM (Read-Only Memory)
+   B) SSD (Solid-State Drive)
+   C) RAM (Random-Access Memory)
+   D) HDD (Hard-Disk Drive)
+   Correct Answer: C
+   Explanation: RAM is volatile memory used by the system to store data for currently running applications. Because it requires power to maintain the stored information, all data in RAM is lost when the computer is turned off.
+ * Which type of memory is non-volatile and typically stores the computer's essential startup instructions, also known as firmware?
+   A) RAM (Random-Access Memory)
+   B) Cache Memory
+   C) Virtual Memory
+   D) ROM (Read-Only Memory)
+   Correct Answer: D
+   Explanation: ROM is non-volatile, meaning it retains its contents even without power. It contains the BIOS or UEFI, which is the firmware needed to boot up the computer and initialize the hardware before the operating system takes over.
+ * What is the primary purpose of cache memory?
+   A) To act as long-term archival storage
+   B) To provide extremely fast access to frequently used data for the CPU
+   C) To store the operating system permanently
+   D) To expand the computer's primary storage capacity
+   Correct Answer: B
+   Explanation: Cache is a small, very high-speed type of memory located closer to the CPU than RAM. It stores copies of data from the most frequently used main memory locations to reduce the time it takes for the CPU to access that data, thereby improving overall system performance.
+ * RAM and ROM are both classified as what type of memory?
+   A) Secondary Memory
+   B) Primary Memory
+   C) Tertiary Memory
+   D) Offline Memory
+   Correct Answer: B
+   Explanation: Primary memory, also known as main memory, is the memory that the CPU can access directly. Both RAM and ROM fall into this category as they are essential for the computer's immediate operation.
+ * Hard disk drives (HDDs) and solid-state drives (SSDs) are examples of:
+   A) Primary Memory
+   B) Cache Memory
+   C) Secondary Memory
+   D) Registers
+   Correct Answer: C
+   Explanation: Secondary memory (or secondary storage) is non-volatile storage that is not directly accessible by the CPU. It is used for long-term storage of data and programs. HDDs, SSDs, and optical discs are common examples.
+Storage Devices
+
+![[Pasted image 20251005171703.jpg]]
+
+ * Which storage device consists of spinning magnetic disks, or platters, to read and write data? 
+   A) Solid-State Drive (SSD)
+   B) USB Flash Drive
+   C) Hard Disk Drive (HDD)
+   D) Blu-ray Disc
+   Correct Answer: C
+   Explanation: A Hard Disk Drive (HDD) is an electro-mechanical data storage device that uses magnetic storage to store and retrieve digital information. It features one or more rigid, rapidly rotating platters coated with magnetic material, with magnetic heads that read and write data to the surfaces.
+ * What is the primary advantage of a Solid-State Drive (SSD) compared to a Hard Disk Drive (HDD)?
+   A) Lower cost per gigabyte
+   B) Higher storage capacity
+   C) Faster data access speeds and greater durability
+   D) Longer lifespan under heavy writing
+   Correct Answer: C
+   Explanation: SSDs use flash-based memory and have no moving parts. This allows them to read and write data much faster than HDDs. Their lack of moving parts also makes them more resistant to physical shock and therefore more durable.
+ * CDs, DVDs, and Blu-ray discs are all examples of what type of storage device?
+   A) Magnetic Storage
+   B) Optical Storage
+   C) Flash Storage
+   D) Volatile Storage
+   Correct Answer: B
+   Explanation: These are all types of optical storage. They store data as pits and lands on the surface of the disc, which are read by a laser beam. Each format (CD, DVD, Blu-ray) uses different laser wavelengths to read progressively smaller pits, allowing for greater storage capacity.
+ * USB flash drives and memory cards rely on which type of memory technology?
+   A) Magnetic Tape
+   B) Optical Laser
+   C) Flash Memory
+   D) Volatile RAM
+   Correct Answer: C
+   Explanation: USB drives and memory cards use Flash Memory, a type of non-volatile memory that can be electronically erased and reprogrammed. It is a specific type of EEPROM (Electrically Erasable Programmable Read-Only Memory).
+ * An SSD offers significant performance improvements over an HDD primarily because it:
+   A) Uses a faster spinning platter
+   B) Has no moving mechanical parts
+   C) Can store more data
+   D) Uses a laser to read data
+   Correct Answer: B
+   Explanation: The absence of moving parts is the key reason for an SSD's speed. Unlike an HDD, which must physically move a read/write head over a spinning platter to locate data, an SSD can access any location in its memory almost instantly, eliminating seek time and rotational latency.
+Input Devices
+ * Which of the following is the most common example of a pointing device used with a graphical user interface (GUI)? 🖱️
+   A) Keyboard
+   B) Scanner
+   C) Mouse
+   D) Printer
+   Correct Answer: C
+   Explanation: A mouse is a hand-held pointing device that detects two-dimensional motion relative to a surface. This motion is typically translated into the motion of a pointer on a display, allowing for the smooth control of a computer's graphical user interface.
+ * What is the primary function of a scanner?
+   A) To display images on a screen
+   B) To convert physical documents or photos into digital files
+   C) To print digital files onto paper
+   D) To record audio
+   Correct Answer: B
+   Explanation: A scanner is an input device that optically scans images, printed text, or objects and converts them into a digital image. This allows a physical item to be stored, viewed, or edited on a computer.
+ * A microphone is used to capture sound. What type of device is it?
+   A) Output Device
+   B) Storage Device
+   C) Input Device
+   D) Processing Device
+   Correct Answer: C
+   Explanation: A microphone is an input device that converts sound waves into electrical signals. These signals can then be processed by a computer to be recorded, transmitted, or manipulated.
+ * The layout of keys labeled QWERTY is found on which input device?
+   A) Mouse
+   B) Graphics Tablet
+   C) Keyboard
+   D) Game Controller
+   Correct Answer: C
+   Explanation: QWERTY is the most common modern-day keyboard layout for Latin-script alphabets. The name comes from the first six keys appearing on the top left letter row of the keyboard.
+ * A barcode reader, often seen in retail stores, is an example of an:
+   A) Output device
+   B) Input device
+   C) Audio device
+   D) Storage device
+   Correct Answer: B
+   Explanation: A barcode reader is an input device that captures and reads the information contained in a barcode. It scans the pattern of black and white bars and translates it into a digital code that the computer can process, typically to look up a product's price and information.
+Output Devices
+ * The sharpness and clarity of an image on a monitor are determined by its __________, which is the number of pixels displayed on the screen.
+   A) Refresh Rate
+   B) Aspect Ratio
+   C) Resolution
+   D) Contrast Ratio
+   Correct Answer: C
+   Explanation: Resolution refers to the number of distinct pixels in each dimension that can be displayed. It is usually quoted as width × height, for example, "1920 × 1080". A higher resolution means more pixels are used to create the image, resulting in a sharper and clearer picture.
+ * Which type of printer works by spraying tiny droplets of ink onto paper?
+   A) Laser Printer
+   B) Dot Matrix Printer
+   C) Inkjet Printer
+   D) Plotter
+   Correct Answer: C
+   Explanation: An inkjet printer operates by propelling variably-sized droplets of liquid ink onto paper. It is a common type of printer for home and small office use, known for its ability to produce good quality color prints.
+ * A plotter is a specialized output device primarily used for which purpose?
+   A) Printing standard text documents
+   B) Creating high-quality photo prints
+   C) Printing high-resolution text and graphics for books
+   D) Printing large-format vector graphics, such as architectural blueprints
+   Correct Answer: D
+   Explanation: A plotter is a computer printer for printing vector graphics. It uses a pen, pencil, or other writing tool to draw continuous lines rather than a series of dots, like a traditional printer. This makes it ideal for large, precise drawings like blueprints, engineering designs, and maps. 
+
+![[Pasted image 20251005171633.jpg]]
+
+ * Speakers and headphones are examples of what type of device? 🎧
+   A) Input Devices
+   B) Output Devices
+   C) Storage Devices
+   D) Processing Devices
+   Correct Answer: B
+   Explanation: Speakers and headphones are output devices because they take an electrical signal from the computer and convert it into audible sound waves that a person can hear.
+ * The speed of a consumer-grade printer is most commonly measured in:
+   A) Dots Per Inch (DPI)
+   B) Gigahertz (GHz)
+   C) Pages Per Minute (PPM)
+   D) Revolutions Per Minute (RPM)
+   Correct Answer: C
+   Explanation: Pages Per Minute (PPM) is the standard rating for how quickly a printer can produce documents. It measures the number of standard letter-sized pages the printer can output in one minute, providing a straightforward way to compare the speed of different models.
+
+-----
+
+* **CPU and Its Components (ALU, CU, Registers)**
+    * 9\. What does CPU stand for? (A) Centre Product Unit (B) Central Programming Unit (C) Control Program Unit (D) Central Processing Unit Correct Answer: (D) Central Processing Unit Explanation: CPU stands for Central Processing Unit, which is the core of the computer responsible for interpreting and executing instructions.
+    * How many types of graphic cards are used? (A) 2 (B) 3 (C) 4 (D) 5 Correct Answer: (B) 3 Explanation: Typically, there are three types of graphic cards: integrated, dedicated, and external.
+
+* **Memory Types: Primary vs. Secondary vs. Cache**
+    * 18\. What is another name for main memory? (A) Secondary memory (B) Primary storage (C) Permanent memory (D) None Correct Answer: (B) Primary storage Explanation: Main memory, or RAM, is also called primary storage because it temporarily holds data that the CPU is currently using.
+
+* **Storage Devices (HDD, SSD, Optical, Flash)**
+    * 10\. Which of these is a secondary storage device? (A) CD-ROM (B) ROM (C) Cache (D) RAM Correct Answer: (A) CD-ROM Explanation: CD-ROM is secondary storage because it stores data long-term. RAM and cache are primary storage (temporary), and ROM is non-volatile memory used for storing firmware.
+    * 11\. Which of these is a secondary storage device? (A) Hard disk drive (B) CD-ROM drive (C) Tape drive (D) All Correct Answer: (D) All Explanation: Hard disk drives, CD-ROM drives, and tape drives are all examples of secondary storage, providing long-term data storage.
+
+* **Input Devices (Keyboard, Mouse, Scanner)**
+    * 13\. Which of the following is an input device? (A) Keyboard (B) Touchpad (C) Microphone (D) All Correct Answer: (D) All Explanation: A keyboard, touchpad, and microphone are all input devices used to provide data to the computer.
+    * 14\. Which of these is not an input device? (A) Speaker (B) Scanner (C) Mouse (D) Digital camera Correct Answer: (A) Speaker Explanation: A speaker is an output device, not an input device. A mouse, scanner, and digital camera all input data into the system.
+    * 15\. Which key is used to change lowercase letters to uppercase and vice versa? (A) Alt (B) Enter (C) Ctrl (D) Caps Lock Correct Answer: (D) Caps Lock Explanation: The Caps Lock key toggles between lowercase and uppercase letter input. Alt and Ctrl are modifier keys used in shortcuts, and Enter is used to submit or confirm actions.
+    * 21\. Which key is used to cancel the current operation? (A) Alt (B) Caps Lock (C) Esc (D) Num Lock Correct Answer: (C) Esc Explanation: The Esc (Escape) key is commonly used to cancel or exit an ongoing operation. The other keys perform different functions, such as entering data or toggling caps lock.
+    * 22\. What is another name for the arrow keys? (A) Function keys (B) Cursor Control keys (C) Toggle keys (D) Special keys Correct Answer: (B) Cursor Control keys Explanation: Arrow keys are used to control the movement of the cursor on the screen, making them cursor control keys.
+    * 23\. Which of these is not a pointing device? (A) Scanner (B) Pointing stick (C) Digitizing tablet (D) Touchpad Correct Answer: (A) Scanner Explanation: A scanner captures data from physical documents but is not used for controlling the cursor. Pointing devices, like a touchpad or pointing stick, are used to navigate the screen.
+    * 24\. Which pointing device has a vertical handle like a gearshift lever? (A) Light pen (B) Pointing stick (C) Trackball (D) Joystick Correct Answer: (D) Joystick Explanation: A joystick typically features a vertical handle and is used for controlling movement, especially in gaming or simulations. Other options are either for precise control or different input methods.
+    * 25\. Which pointing device uses sensors to detect the touch of a finger? (A) Touchscreen (B) Light pen (C) Pointing stick (D) Joystick Correct Answer: (A) Touchscreen Explanation: A touchscreen uses sensors to detect touch and translate it into input. A joystick or pointing stick requires physical movement, and a light pen interacts with displays in a different way.
+    * 26\. Which device is used for imaging input? (A) Tablet (B) Icon (C) Barcode reader (D) Scanner Correct Answer: (D) Scanner Explanation: A scanner is used to input images or documents by converting physical items into digital format.
+    * 27\. What is the barcode commonly known as? (A) Universal Product Code (B) EBCDIC code (C) ASCII code (D) Unicode Correct Answer: (A) Universal Product Code Explanation: Barcodes typically use the Universal Product Code (UPC) for identifying products in retail. The other options are character encoding systems unrelated to barcodes.
+    * 28\. What device translates barcode symbols into digital code? (A) MICR (B) Barcode Reader (C) OCR (D) OMR Correct Answer: (B) Barcode Reader Explanation: A barcode reader scans barcode symbols and converts them into digital data for processing. The other devices serve different purposes, like reading magnetic ink or optical marks.
+    * 29\. What device is used to check and process student test marks? (A) OMR (B) Barcode Reader (C) Smart card example (D) MICR Correct Answer: (A) OMR Explanation: OMR (Optical Mark Recognition) is used to scan answer sheets and process test marks. Barcode readers are used for product identification, and MICR is used for checks.
+    * 30\. Which device is used to capture audio input? (A) Digital camera (B) Microphone (C) Video camera (D) Speaker Correct Answer: (B) Microphone Explanation: A microphone captures audio input. Digital and video cameras capture visual data, and a speaker is used for audio output.
+    * Which technology is used to read data on cheques? (A) MICR (B) OMR (C) OCR (D) CAT Correct Answer: (A) MICR Explanation: MICR (Magnetic Ink Character Recognition) is used to read data printed on cheques using magnetic ink.
+    * What does MICR stand for? (A) Magnetic Ink Character Reading (B) Magnetic Ink Character Recorder (C) Magnetic Ink Character Reader (D) Magical Ink Character Reader Correct Answer: (C) Magnetic Ink Character Reader Explanation: MICR is used for reading characters printed with magnetic ink, often used in banking applications like cheques.
+    * Which of the following is a mouse event? (A) Left click (B) Right click (C) Double click (D) All Correct Answer: (D) All Explanation: All of these options—left click, right click, and double click—are common mouse events used to interact with a computer.
+    * Which of the following is not a mouse event? (A) Left click (B) Right click (C) Center click (D) Drag Correct Answer: (C) Center click Explanation: Center click is not a standard mouse event compared to left click, right click, and drag.
+    * Which event of the mouse is normally used to select an object? (A) Left click (B) Right click (C) Center click (D) Drag Correct Answer: (A) Left click Explanation: Left click is typically used to select an object or open a file or application.
+    * Which event of the mouse is used to select multiple items at a time or to move an item(s) from one location to another? (A) Left click (B) Right click (C) Center click (D) Drag Correct Answer: (D) Drag Explanation: Dragging is used to move items or select multiple items by holding the mouse button down and moving the mouse.
+
+* **Output Devices (Monitor, Printer, Plotter)**
+    * 1\. What term refers to the clarity of a screen display? (A) Resolution (B) Discrete (C) Pixel (D) LCD Correct Answer: (A) Resolution Explanation: Resolution refers to the clarity or sharpness of a screen display, typically represented by the number of pixels it can show. While pixels are individual elements of the display, they do not measure overall clarity. LCD is a display technology, not a measure of sharpness.
+    * 8\. What type of printer is an inkjet printer? (A) LASER printer (B) Impact printer (C) COM printer (D) Non-Impact Printer Correct Answer: (D) Non-Impact Printer Explanation: An inkjet printer is a non-impact printer, meaning it does not physically strike the paper to create an image or text, unlike impact printers that use a hammer or pin.
+    * Which of the following is an output device? (A) Monitor (B) Speaker (C) Printer (D) All Correct Answer: (D) All Explanation: Monitor, speaker, and printer are all output devices because they display or produce results from computer processing. A monitor displays visuals, a speaker produces sound, and a printer provides a hard copy of the output.
+    * Printers and monitors are examples of which unit? (A) Input unit (B) Storage unit (C) Output unit (D) Processing unit Correct Answer: (C) Output unit Explanation: Printers and monitors are output devices, meaning they display or print the processed data. They do not input or store data.
+    * Which of these is not related to softcopy output? (A) CRT (B) Plotter, printer (C) Monitor (D) Screen Correct Answer: (B) Plotter, printer Explanation: Plotters and printers provide hardcopy outputs, whereas CRTs, monitors, and screens provide softcopy outputs by displaying data visually.
+    * Which printer works like a photocopying machine? (A) Inkjet printer (B) Bubble printer (C) Laser printer (D) Band printer Correct Answer: (C) Laser printer Explanation: Laser printers use a process similar to photocopying, where a laser beam transfers ink onto paper to create a printout.
+    * An inkjet printer is an example of which type of printer? (A) Laser printer (B) Impact printer (C) COM printer (D) Non-impact printer Correct Answer: (D) Non-impact printer Explanation: An inkjet printer is a non-impact printer because it does not physically strike the paper; instead, it sprays ink onto the paper.
+    * Which of the following is not an output device? (A) Monitor (B) Plotter (C) Speaker (D) Scanner Correct Answer: (D) Scanner Explanation: A scanner is an input device, as it scans documents or images into the computer. The others are output devices that produce or display results.
+    * A monitor with VGA cards has which resolution? (A) 1024 x 768 pixels (B) 800 x 600 pixels (C) 640 x 570 pixels (D) 320 x 200 pixels Correct Answer: (D) 320 x 200 pixels Explanation: VGA (Video Graphics Array) supports lower resolution, typically 320 x 200 pixels, compared to modern display standards.
+    * What are the characteristics of a display screen? (A) Resolution (B) Size (C) Color (D) All Correct Answer: (D) All Explanation: A display screen is characterized by its resolution, size, and color capabilities, all of which contribute to its visual output.
+    * Which of the following is an impact printer? (A) Dot matrix printer (B) Daisy wheel printer (C) Line printer (D) All Correct Answer: (D) All Explanation: Dot matrix, daisy wheel, and line printers all use impact technology, where a mechanism physically strikes the paper to form characters.
+    * What is the best print quality provided by a dot matrix printer? (A) 24 pins (B) 18 pins (C) 9 pins (D) 20 pins Correct Answer: (A) 24 pins Explanation: The more pins in a dot matrix printer, the higher the print quality, with 24 pins providing the best output compared to fewer pins.
+    * Which printer can print one character at a time? (A) Dot matrix printer (B) Daisy wheel printer (C) Laser printer (D) Both a & b Correct Answer: (D) Both a & b Explanation: Dot matrix and daisy wheel printers are character printers, meaning they print one character at a time, unlike page printers like laser printers.
+    * What does DPI stand for? (A) Data Per Inch (B) Digit Per Inch (C) Dots Per Inch (D) None Correct Answer: (C) Dots Per Inch Explanation: DPI (Dots Per Inch) is a measure of print resolution or image quality, referring to the number of dots the printer can produce per inch.
+    * Which output device is used to print continuous output, such as tracking an earthquake reading? (A) Flatbed plotter (B) Dot matrix printer (C) Drum plotter (D) Line printer Correct Answer: (C) Drum plotter Explanation: A drum plotter is used for continuous output, such as long, unbroken lines or data, making it suitable for things like earthquake readings.
+
+
+
+**3. Computer Hardware Basics**
+
+**CPU and Its Components (ALU, CU, Registers)**
+1. What is the control unit of a digital computer often called?
+    - clock
+    - brain
+    - main memory
+    - all of them
+Correct Answer: brain
+Explanation: The control unit (CU) is a core component of the CPU that directs the operations of the processor. It is often referred to as the 'nerve center' of the computer, as it manages and coordinates all the computer's activities. The term 'brain' is often used more broadly for the entire CPU, but in this context, it relates to the control function.
+
+2. ALU is____________?
+    - Arithmetic Logic Unit
+    - Array Logic Unit
+    - Application Logic Unit
+    - None of above
+Correct Answer: Arithmetic Logic Unit
+Explanation: ALU stands for Arithmetic Logic Unit. It is a fundamental part of a computer's Central Processing Unit (CPU) that carries out arithmetic operations (like addition, subtraction) and logic operations (like AND, OR, NOT) on the operands in computer instruction words.
+
+3. Which of the following are components of Central Processing Unit (CPU) ?
+    - Arithmetic logic unit, Mouse
+    - Arithmetic logic unit, Control unit
+    - Arithmetic logic unit, Integrated Circuits
+    - Control Unit, Monitor
+Correct Answer: Arithmetic logic unit, Control unit
+Explanation: The Central Processing Unit (CPU) is the primary component of a computer that performs most of the processing. Its two main components are the Arithmetic Logic Unit (ALU), which performs calculations and logical comparisons, and the Control Unit (CU), which directs and coordinates the computer's operations.
+
+4. What is the central component that executes instructions in a computer system?
+    - ALU
+    - Memory
+    - CPU
+    - Control unit
+Correct Answer: CPU
+Explanation: The CPU (Central Processing Unit) is the primary component of a computer that acts as its "brain." It is responsible for interpreting and executing most of the commands from the computer's other hardware and software, making it the central component for instruction execution.
+
+5. If a computer has more than one processor then it is known as__________?
+    - Uni-process
+    - Multiprocessor
+    - Multi-threaded
+    - Multi-programming
+Correct Answer: Multiprocessor
+Explanation: A computer system with two or more central processing units (CPUs) is known as a multiprocessor system. Each processor can execute instructions independently, allowing for parallel processing and significantly improving the system's performance for complex tasks.
+
+6. What does DMA stand for in microprocessor terminology?
+    - Direct Memory Access
+    - Direct Module Access
+    - Direct Memory Allocation
+    - None of These
+Correct Answer: Direct Memory Access
+Explanation: DMA stands for Direct Memory Access. It is a feature of computer systems that allows certain hardware subsystems to access main system memory (RAM) independently of the central processing unit (CPU), which improves performance by offloading memory transfer tasks from the CPU.
+
+7. What type of gates are AND, OR, and NOT classified as?
+    - Multiplexer
+    - Demultiplexer
+    - Logic gate
+    - All of these
+Correct Answer: Logic gate
+Explanation: AND, OR, and NOT are fundamental building blocks in digital electronics known as logic gates. They perform basic logical functions and are the basis for all digital circuits and microprocessors. Each gate takes one or more binary inputs and produces a single binary output.
+
+8. Which register is accountable for keeping track of the memory address where the subsequent instruction will be retrieved from?
+    - Program Counter
+    - Memory Data Register
+    - Instruction Register
+    - Memory Address Register
+Correct Answer: Program Counter
+Explanation: The Program Counter (PC) is a special register within the CPU that holds the memory address of the next instruction to be fetched for execution. After an instruction is fetched, the PC is incremented to point to the next instruction in the sequence.
+
+9. What is a type of short-term memory storage?
+    - ROM
+    - Hard Disk
+    - Registers
+    - Circuits
+Correct Answer: Registers
+Explanation: In a computer's Central Processing Unit (CPU), registers are the fastest type of memory. They are small storage locations that hold data and instructions temporarily that the CPU is currently working on, providing extremely quick access for processing.
+
+10. Which unit performs arithmetic calculations?
+    - Arithmetic Unit
+    - Control Unit
+    - Arithmetic Logic Unit
+    - Logic Unit
+Correct Answer: Arithmetic Logic Unit
+Explanation: The Arithmetic Logic Unit (ALU) is a core component of the CPU responsible for performing all arithmetic operations (such as addition, subtraction, multiplication, and division) and logical operations (such as comparisons like AND, OR, and NOT).
+
+11. What does the letter 'C' in CPU represent?
+    - Central
+    - Common
+    - Convenient
+    - Computer
+    - None of these
+Correct Answer: Central
+Explanation: CPU stands for Central Processing Unit. The 'C' stands for Central, which highlights its role as the primary component of a computer that controls operations and performs the processing, acting as the 'brain' of the system.
+
+**Memory Types: Primary vs. Secondary vs. Cache**
+1. Which component is responsible for initializing a computer's high memory in all operating systems?
+    - BIOS
+    - RAM
+    - ROM
+    - CPU
+Correct Answer: BIOS
+Explanation: The BIOS (Basic Input/Output System) is a type of firmware stored on a chip on the motherboard. When a computer is turned on, the BIOS is the first software to run. Its responsibilities include initializing and testing hardware components, including setting up the system's memory for the operating system to use.
+
+2. Which type of memory is prone to data loss when the power is turned off?
+    - {'option': 'ROM', 'description': 'Read-Only Memory'}
+    - {'option': 'RAM', 'description': 'Random Access Memory'}
+    - {'option': 'BIOS', 'description': 'Basic Input/Output System'}
+    - {'option': 'PROM', 'description': 'Programmable Read-Only Memory'}
+Correct Answer: RAM
+Explanation: RAM (Random Access Memory) is a type of volatile memory. This means it requires a constant supply of power to maintain the stored information. When the computer's power is turned off, all data stored in RAM is lost.
+
+3. Memory is made up of_____________?
+    - Set of wires
+    - Set of circuits
+    - Large number of cells
+    - All of these
+Correct Answer: Large number of cells
+Explanation: At its most fundamental level, computer memory is made up of a vast number of memory cells. Each cell is an electronic circuit that can store a single bit of information (a 0 or a 1). These cells are organized into groups (like bytes) and are accessed via a system of circuits and wires.
+
+4. What type of memory serves as an intermediary between the CPU and main memory?
+    - RAM
+    - ROM
+    - Static RAM
+    - Cache memory
+Correct Answer: Cache memory
+Explanation: Cache memory is a small, extremely fast type of volatile memory that is built into the CPU or placed on a separate chip with a direct connection to the CPU. It acts as a buffer between the CPU and the main RAM, storing frequently accessed data and instructions to speed up processing.
+
+5. What is responsible for holding data and instructions temporarily?
+    - A. Hard Disk
+    - B. BIOS
+    - C. RAM
+    - D. Task Manager
+Correct Answer: C
+Explanation: RAM (Random Access Memory) is a type of computer memory that can be read and changed in any order, typically used to store working data and machine code. It is a form of volatile memory, meaning it holds data temporarily while the computer is on, and the data is lost when the power is turned off.
+
+6. in RAM memory, DDR stands for ?
+    - Double sided RIMM
+    - Double data rate
+    - Digital data rate
+    - Dynamic data rate
+Correct Answer: Double data rate
+Explanation: In RAM, DDR stands for Double Data Rate. This technology allows for the transfer of data on both the rising and falling edges of the clock signal, effectively doubling the memory's bandwidth and performance compared to older SDR (Single Data Rate) memory.
+
+7. What type of memory retains its data even when the power is turned off?
+    - RAM
+    - ROM
+    - BIOS
+    - None of Above
+Correct Answer: ROM
+Explanation: ROM stands for Read-Only Memory. It is a type of non-volatile memory, which means it retains its stored information even after the power is turned off. This makes it ideal for storing firmware and the basic startup instructions for a computer.
+
+8. Cache memory works on the principle of ___________ .
+    - Locality of data
+    - Locality of reference
+    - Locality of Memory
+    - Locality of Memory & refer
+Correct Answer: Locality of reference
+Explanation: Cache memory's effectiveness is based on the principle of "locality of reference." This principle states that computer programs tend to access the same set of memory locations repetitively over a short period (temporal locality) and also to access memory locations near the ones it just accessed (spatial locality). The cache stores this likely-to-be-used data for faster access.
+
+9. What type of memory retains its data even when the power is turned off and is also considered fixed?
+    - RAM
+    - ROM
+    - BIOS
+    - CACHE
+Correct Answer: ROM
+Explanation: ROM stands for Read-Only Memory. It is non-volatile, meaning it keeps its data without power. It is also considered "fixed" or "read-only" because, in its standard form, the data is written during manufacturing and cannot be easily changed by the user.
+
+10. What type of memory acts as a high-speed buffer between the memory and CPU for faster processing?
+    - RAM
+    - ROM
+    - EPROM
+    - Cache memory
+    - Flash memory
+Correct Answer: Cache memory
+Explanation: Cache memory is a small, very fast memory that sits between the CPU and the main RAM. It stores copies of the data from frequently used main memory locations to reduce the average time to access data from the main memory, thereby speeding up processing.
+
+**Storage Devices (HDD, SSD, Optical, Flash)**
+1. What does CD-ROM stand for?
+    - Comapctable Read Only Memory
+    - Compact Data Read Only Memory
+    - Comapctable Disk Read Only Memory
+    - Compact Disk Read Only Memory
+Correct Answer: Compact Disk Read Only Memory
+Explanation: CD-ROM is an acronym for Compact Disc Read-Only Memory. It is a type of optical disc that contains data that can be read but not written to or erased. This format was widely used for distributing software, music, and multimedia content.
+
+2. What is the underlying technology used to read and write data on compact disks?
+    - Mechanical systems
+    - Electrical components
+    - Electro Magnetic waves
+    - Laser beams
+Correct Answer: Laser beams
+Explanation: Compact Discs (CDs) use optical storage technology. A high-precision laser beam is used to read microscopic pits and lands on the surface of the disc. The reflection of the laser is interpreted as binary data (0s and 1s), allowing the stored information to be retrieved.
+
+3. What type of storage medium is in the form of a circular plate?
+    - Disk
+    - CPU
+    - Printer
+    - ALU
+Correct Answer: Disk
+Explanation: Storage mediums are used to hold data. A disk, such as a hard disk platter, a CD, a DVD, or a floppy disk, is a flat, circular plate on which data is recorded. This is a common form of storage in computers.
+
+4. What factors determine the storage capacity of a magnetic disk?
+    - The number of tracks per inch of surface
+    - The number of bits per inch of tracks
+    - The number of disk packs in the disk surface
+    - All of the above
+Correct Answer: All of the above
+Explanation: The storage capacity of a magnetic disk is influenced by several factors. These include track density (tracks per inch), bit density (bits per inch on a track), and the total surface area available for recording, which is affected by the number of platters (disks) in a disk pack.
+
+5. Storage is also known as ________?
+    - Secondary storage
+    - Auxiliary storage
+    - Mass storage
+    - All of above
+Correct Answer: All of above
+Explanation: The terms secondary storage, auxiliary storage, and mass storage are often used interchangeably to refer to non-volatile storage that is not directly accessible by the CPU. This includes devices like hard disk drives, SSDs, and optical drives, which are used for long-term data retention.
+
+6. What is the diameter of a Compact Disk?
+    - 10 cm
+    - 11 cm
+    - 12 cm
+    - None of these
+Correct Answer: 12 cm
+Explanation: A standard Compact Disc (CD) has a diameter of 120 millimeters, which is equivalent to 12 centimeters. This size was standardized to store up to 74 minutes of audio, which was said to be the length of Beethoven's 9th Symphony.
+
+7. What type of storage is hard disk drives considered?
+    - volatile
+    - nonvolatile
+    - nonpermanent
+    - temporary
+Correct Answer: nonvolatile
+Explanation: Hard disk drives are a form of non-volatile storage. This means they retain the data written to them even when the computer's power is turned off. The data is stored magnetically on rotating platters, ensuring long-term persistence.
+
+8. Which storage device is typically the slowest in accessing data?
+    - Zip disk
+    - Hard disk
+    - Floppy disk
+    - Magnetic disk
+Correct Answer: Magnetic disk
+Explanation: Magnetic tape is a type of magnetic storage that stores data sequentially. To access data in the middle of the tape, the device must wind through all the preceding data, making its access time significantly slower compared to direct-access devices like hard disks, zip disks, or floppy disks.
+
+9. What type of storage device is a DVD?
+    - hard disk
+    - optical disc
+    - output device
+    - solid-state storage device
+Correct Answer: optical disc
+Explanation: A DVD (Digital Versatile Disc) is a type of optical disc storage technology. Data is read from and written to the disc using a laser beam, which detects microscopic pits and lands on its surface. This is different from magnetic storage (hard disk) or flash memory (solid-state storage).
+
+10. What is the typical storage capacity of a normal CD-ROM?
+    - 680 KB
+    - 680 Bytes
+    - 680 MB
+    - 60 GB
+Correct Answer: 680 MB
+Explanation: A standard CD-ROM (Compact Disc Read-Only Memory) has a storage capacity of approximately 650 to 700 megabytes (MB). The 680 MB value is a commonly cited capacity, which was sufficient for distributing software, music albums, and other data in its time.
+
+11. Which of the following is a secondary memory device?
+    - Keyboard
+    - Disk
+    - ALU
+    - All of the above
+Correct Answer: Disk
+Explanation: Secondary memory devices are used for long-term, non-volatile storage. A disk, such as a hard disk drive or a floppy disk, is a prime example of a secondary memory device. A keyboard is an input device, and the ALU (Arithmetic Logic Unit) is a part of the CPU.
+
+12. Which type of memory does a magnetic disk belong to?
+    - Secondary memory
+    - Primary memory
+    - Main memory
+    - Both (1) and (2)
+Correct Answer: Secondary memory
+Explanation: A magnetic disk, such as a hard drive, is a form of secondary memory (or storage). It is non-volatile, meaning it retains data when the power is off, and is used for long-term storage of files and the operating system. Primary memory (like RAM) is volatile and holds data the CPU is actively using.
+
+13. What was the storage capacity of a standard 3.5 inch floppy disk?
+    - 40 MB
+    - 1.44 GB
+    - 1.40 GB
+    - 1.44 MB
+Correct Answer: 1.44 MB
+Explanation: The most common and well-known format for a 3.5-inch floppy disk was the high-density (HD) version, which had a formatted storage capacity of 1.44 megabytes (MB). This was a standard for personal computers for many years.
+
+**Input Devices (Keyboard, Mouse, Scanner)**
+1. What technology transforms drawings, printed text, or images into a digital format?
+    - Keyboard
+    - Scanner
+    - OMR
+    - None of these
+Correct Answer: Scanner
+Explanation: A scanner is an input device that optically scans images, printed text, handwriting, or an object and converts it into a digital image. It is the primary tool used for digitizing physical documents and pictures.
+
+2. What device is used in banks to read and verify the data on cheques?
+    - Optical Character Reader
+    - Optical Mark Reader
+    - Magnetic Ink Character Reader
+    - All of the above
+Correct Answer: Optical Character Reader
+Explanation: While MICR (Magnetic Ink Character Recognition) is the primary technology, OCR (Optical Character Reader) can also be used to scan and recognize the printed text on cheques. It converts the scanned images of characters into machine-encoded text.
+
+3. What type of keys are F1 through F12 referred to as?
+    - Modifier keys
+    - Control keys
+    - Function keys
+    - Navigation keys
+Correct Answer: Function keys
+Explanation: The keys labeled F1 through F12 on a computer keyboard are known as function keys. Their specific purpose or function can vary depending on the operating system and the software application that is currently active.
+
+4. Device used to enter data or information into a computer include:__________?
+    - Keyboard
+    - Mouse
+    - Microphone
+    - All
+Correct Answer: All
+Explanation: An input device is any hardware component that allows users to enter data and instructions into a computer. A keyboard is used for typing text, a mouse is used for pointing and clicking, and a microphone is used to input sound. Therefore, all the listed items are input devices.
+
+5. What device translates data and signals into a format that a computer can process?
+    - Input
+    - Output
+    - Storage
+    - Memory
+Correct Answer: Input
+Explanation: An input device's primary role is to act as a bridge between the user and the computer. It takes real-world actions or information (like a key press, mouse movement, or scanned image) and converts it into digital signals that the computer's processor can understand and process.
+
+6. What device acts as an input method for a computer?
+    - VDU
+    - TV
+    - Printer
+    - Light pen
+Correct Answer: Light pen
+Explanation: A light pen is a computer input device in the form of a light-sensitive wand. Users can point to objects or draw on a CRT screen, allowing for direct interaction. A VDU (monitor) and printer are output devices, while a TV is primarily for display.
+
+7. What is a light pen?
+    - Mechanical Input device
+    - Optical input device
+    - Electronic input device
+    - Optical output device
+Correct Answer: Optical input device
+Explanation: A light pen is an input device that is sensitive to light. It works by detecting changes in brightness on a CRT screen as the screen's electron beam refreshes the display, allowing the computer to determine the pen's position. Because it uses light detection, it is classified as an optical input device.
+
+8. What type of device is used for pointing and drawing?
+    - Mouse
+    - Scanner
+    - Printer
+    - CD-ROM
+Correct Answer: Mouse
+Explanation: A mouse is a quintessential pointing device used to control the cursor on a graphical user interface. It allows users to "point" at icons and menus, and its movement can be translated into drawing or selecting actions on the screen.
+
+9. Which of the following are considered input devices?
+    - Keyboard
+    - Mouse
+    - Card reader
+    - All of these
+Correct Answer: All of these
+Explanation: Input devices are used to send data to a computer. A keyboard sends text data, a mouse sends positioning and click data, and a card reader sends data from a card (like a memory card or credit card). All three are examples of input devices.
+
+**Output Devices (Monitor, Printer, Plotter)**
+1. What does VGA stand for in computer terminology?
+    - Video Graphics Adapter
+    - Video Graphics Array
+    - Visual Graphics Array
+    - Volatile Graphics Array
+Correct Answer: Video Graphics Array
+Explanation: VGA stands for Video Graphics Array. It is a display standard for computer monitors first introduced by IBM in 1987. The term can refer to the standard itself, the 15-pin D-subminiature VGA connector, or the 640×480 resolution.
+
+2. What is an alternative term for a device used for visual display of information from a computer?
+    - DVU
+    - VUD
+    - VDU
+    - None of these
+Correct Answer: VDU
+Explanation: VDU stands for Visual Display Unit. It is a general term for any device that displays visual information from a computer, with the most common example being a monitor.
+
+3. The ribbon is used in_________?
+    - Laser Printer
+    - Plotter
+    - Ink-jet printer
+    - Dot Matrix printer
+Correct Answer: Dot Matrix printer
+Explanation: A dot matrix printer is a type of impact printer. It works by striking an ink-soaked cloth ribbon against the paper, using a matrix of pins to form characters. Laser printers use toner, and inkjet printers spray liquid ink.
+
+4. CRT is the technology used in a:___________?
+    - Mouse
+    - Monitor
+    - Trojan Horse
+    - None of these
+Correct Answer: Monitor
+Explanation: CRT stands for Cathode-Ray Tube, which is a vacuum tube technology used to display images. For many decades, CRT was the standard technology for computer monitors and television screens before being replaced by flat-panel displays like LCD and LED.
+
+5. What device category includes printers and monitors?
+    - Input units
+    - Output Units
+    - Storage Unit
+    - Processing Unit
+Correct Answer: Output Units
+Explanation: Output devices are any pieces of computer hardware that convert information into human-perceptible form. Monitors display visual information (soft copy), and printers create physical copies of information (hard copy). Both are used to present the results of the computer's processing.
+
+6. What is the output received on the display screen or in the audio or video form known as?
+    - Hard Copy
+    - Soft Copy
+    - Light Copy
+    - None of these
+Correct Answer: Soft Copy
+Explanation: A soft copy is a digital version of a document or file that is viewed on a display screen, such as a monitor or phone. It is intangible, unlike a hard copy, which is a physical printout of the document on paper.
+
+7. All the output which is Printed on a paper is called_________?
+    - Soft Copy
+    - Hard Copy
+    - Both A & B
+    - None of these
+Correct Answer: Hard Copy
+Explanation: A hard copy is a physical copy or printout of a digital document. It is a tangible version of the information, in contrast to a soft copy, which exists only in digital form on a screen.
+
+8. How is the output quality of a printer typically measured?
+    - Dot per inch
+    - Dot per sq. inch
+    - Dots printed per unit time
+    - All of above
+Correct Answer: Dot per inch
+Explanation: The resolution of a printer, which determines its output quality, is measured in DPI, or dots per inch. This value indicates how many individual dots of ink a printer can place in a one-inch line, with a higher DPI generally resulting in a sharper and more detailed image.
+
+
+**2. History of Computers**
+
+-   **Generations of Computers**
+    1.  Which generation of computers was from 1964–1977?
+        A. First
+        B. Second
+        C. Third
+        D. Fourth
+        E. None of these
+        Correct Answer: C. Third
+        Explanation: Third-generation computers used integrated circuits, making them smaller and more efficient.
+    2.  A typical modern computer uses which component type?
+        A. LSI chips
+        B. Vacuum tubes
+        C. Valves
+        D. All of these
+        E. None of these
+        Correct Answer: A. LSI chips
+        Explanation: Large Scale Integration (LSI) chips contain thousands of transistors, replacing older technologies.
+
+-   **Important Computer Inventors and Inventions**
+    1.  The ‘Difference Analyzer’ was created by:
+        A. Alan Kay
+        B. Douglas Knuth
+        C. Vannevar Bush
+        D. Peter Norton
+        Correct Answer: C. Vannevar Bush
+        Explanation: Vannevar Bush developed the ‘Difference Analyzer’, an early mechanical computer for solving differential equations.
+    2.  The first mechanical computer designed by Charles Babbage was called what?
+        A. Abacus
+        B. Processor
+        C. Calculator
+        D. Analytical Engine
+        E. None of these
+        Correct Answer: D. Analytical Engine
+        Explanation: The Analytical Engine was a proposed mechanical general-purpose computer designed in the 1830s.
+    3.  Who built the first mechanical calculator?
+        A. Joseph Marie Jacquard
+        B. John Mauchly
+        C. Blaise Pascal
+        D. Howard Aiken
+        E. None of these
+        Correct Answer: C. Blaise Pascal
+        Explanation: Blaise Pascal invented the Pascaline in 1642, one of the earliest mechanical calculators.
+
+-   **Development of Internet & World Wide Web**
+    1.  The Internet was originally a project of which government agency?
+        A. ARPA
+        B. NSF
+        C. NSA
+        D. FCC
+        Correct Answer: A. ARPA
+        Explanation: ARPA (Advanced Research Projects Agency) initiated the development of what would become the internet.
+
+
+**3. Computer Hardware Basics**
+
+-   **CPU and Its Components (ALU, CU, Registers)**
+    1.  The CPU consists of:
+        A. Control unit, arithmetic-logic unit, primary storage
+        B. Control unit, input/output processing
+        C. Control unit, ALU, secondary storage
+        D. Control unit, memory management
+        Correct Answer: A. Control unit, arithmetic-logic unit, primary storage
+        Explanation: The CPU is made up of the control unit, ALU (arithmetic-logic unit), and primary storage like RAM.
+    2.  In a student grading system, Student Last Name, Student Address, and Final Course Grade would be classified as:
+        A. Inheritance
+        B. Information
+        C. Encapsulation
+        D. Polymorphism
+        Correct Answer: B. Information
+        Explanation: These are all pieces of data representing student information in a system.
+    3.  Which of the following is part of the CPU?
+        A. Printer
+        B. Keyboard
+        C. Mouse
+        D. Arithmetic Logic Unit
+        E. None of these
+        Correct Answer: D. Arithmetic Logic Unit
+        Explanation: The ALU performs mathematical and logical operations inside the CPU.
+    4.  The Control Unit of a digital computer is often called what?
+        A. Clock
+        B. Nerve center
+        C. ICs
+        D. All of these
+        E. None of these
+        Correct Answer: D. All of these
+        Explanation: The Control Unit directs all operations, acting as the “nerve center” of the computer.
+    5.  The Memory Data Register (MDR) holds what?
+        A. Address of memory location
+        B. Segment number
+        C. Number of transistors
+        D. A and B
+        E. None of these
+        Correct Answer: E. None of these
+        Explanation: The MDR temporarily stores data being transferred to or from memory.
+    6.  Which device can distinguish between data and programs?
+        A. Input device
+        B. Output device
+        C. Memory
+        D. Microprocessor
+        E. None of these
+        Correct Answer: D. Microprocessor
+        Explanation: The microprocessor processes instructions and differentiates between data and executable commands.
+    7.  Where are the contents of information stored?
+        A. Memory data register
+        B. Memory address register
+        C. Memory arithmetic registers
+        D. Memory access register
+        E. None of these
+        Correct Answer: A. Memory data register
+        Explanation: The MDR temporarily holds data being transferred to or from the memory.
+    8.  The memory unit is part of which component?
+        A. Input device
+        B. Control unit
+        C. Output device
+        D. Central Processing Unit
+        E. None of these
+        Correct Answer: D. Central Processing Unit
+        Explanation: The CPU includes the memory unit, control unit, and arithmetic logic unit.
+    9.  CPU speed is measured in what unit?
+        A. Hours
+        B. Minutes
+        C. Million instructions per second
+        D. Seconds
+        E. None of these
+        Correct Answer: C. Million instructions per second
+        Explanation: MIPS measures CPU processing performance.
+    10. The main system board of a computer is called:
+        A. Motherboard
+        B. Processor
+        C. Integrated circuit
+        D. Microchip
+        E. None of these
+        Correct Answer: A. Motherboard
+        Explanation: The motherboard holds the CPU, memory, and essential components for system operation.
+    11. Which operation is NOT performed by the CPU?
+        A. Data transfer
+        B. Logic operation
+        C. Arithmetic operation
+        D. All of the above
+        E. None of these
+        Correct Answer: D. All of the above
+        Explanation: The CPU performs all listed operations.
+
+-   **Memory Types: Primary vs. Secondary vs. Cache**
+    1.  Which type of memory does not forget its contents?
+        A. ROM
+        B. RAM
+        C. PROM
+        D. EPROM
+        Correct Answer: A. ROM
+        Explanation: ROM (Read-Only Memory) is non-volatile, meaning it retains data even when the power is off.
+    2.  Which computer memory is non-volatile and can be electrically erased and reprogrammed?
+        A. Flash memory
+        B. RAM
+        C. Cache
+        D. ROM
+        E. None of these
+        Correct Answer: A. Flash memory
+        Explanation: Flash memory retains data without power and is commonly used in USB drives and SSDs.
+    3.  Saving to which device ensures data remains intact even after power is off?
+        A. RAM
+        B. Motherboard
+        C. Secondary storage device
+        D. Primary storage device
+        E. None of these
+        Correct Answer: C. Secondary storage device
+        Explanation: Secondary storage like hard drives and SSDs retains data without power.
+    4.  Which statement about memory is true?
+        A. Cache is bigger than RAM
+        B. Cache is smaller than RAM
+        C. ROM is faster than RAM
+        D. ROM content is user-writable
+        E. None of these
+        Correct Answer: B. Cache is smaller than RAM
+        Explanation: Cache memory is smaller but faster than RAM, storing frequently used data.
+    5.  Programs stored in ROM are called what?
+        A. Hardware
+        B. Firmware
+        C. Software
+        D. Utility
+        E. None of these
+        Correct Answer: B. Firmware
+        Explanation: Firmware is permanent software programmed into read-only memory.
+    6.  Programs stored in ROM are called what?
+        A. Hardware
+        B. Firmware
+        C. Software
+        D. All of the above
+        E. None of these
+        Correct Answer: B. Firmware
+        Explanation: Firmware is non-volatile software permanently stored in ROM.
+    7.  Which of the following is not a type of memory?
+        A. RAM
+        B. EEPROM
+        C. ROM
+        D. NIC
+        E. None of these
+        Correct Answer: D. NIC
+        Explanation: NIC (Network Interface Card) is a networking device, not a memory type.
+    8.  Saving to which device keeps data intact after power-off?
+        A. Secondary storage device
+        B. RAM
+        C. Motherboard
+        D. Primary storage device
+        E. None of these
+        Correct Answer: A. Secondary storage device
+        Explanation: Secondary storage like hard drives and SSDs retains data without power.
+    9.  The contents of ____ are lost when the computer is turned off.
+        A. Storage
+        B. Memory
+        C. Input
+        D. Output
+        E. None of these
+        Correct Answer: B. Memory
+        Explanation: Volatile memory like RAM loses its contents when power is off.
+
+-   **Storage Devices (HDD, SSD, Optical, Flash)**
+    1.  Which of these is a secondary memory device?
+        A. CPU
+        B. ALU
+        C. Floppy disk
+        D. Mouse
+        Correct Answer: C. Floppy disk
+        Explanation: A floppy disk is a secondary memory device used for data storage.
+    2.  Reusable optical storage typically has the acronym:
+        A. CD
+        B. DVD
+        C. RW
+        D. ROM
+        Correct Answer: C. RW
+        Explanation: RW (Rewritable) is used for optical storage media that can be erased and rewritten, such as CD-RW or DVD-RW.
+    3.  Which storage type uses magnetic disks to store and retrieve data?
+        A. Hard disk drive
+        B. SSD
+        C. Optical disc
+        D. Flash card
+        E. None of these
+        Correct Answer: A. Hard disk drive
+        Explanation: HDDs store data on spinning magnetic platters read by a moving head.
+    4.  A storage device connected directly to a network is known as what?
+        A. Network attached storage
+        B. Storage area network
+        C. Direct attached storage
+        D. RAID
+        E. None of these
+        Correct Answer: A. Network attached storage
+        Explanation: NAS is a file-level storage system connected to a network for centralized data access.
+    5.  In a tape library, which robotic component changes and stores multiple tape cartridges?
+        A. Backup device
+        B. RAID
+        C. Redundant system
+        D. Auto loader
+        E. None of these
+        Correct Answer: D. Auto loader
+        Explanation: An auto loader automates the loading and unloading of tape cartridges for backups or archiving.
+    6.  Having more than one of the same component is an example of what type of system?
+        A. Scalable
+        B. Redundant
+        C. RAID
+        D. Backup
+        E. None of these
+        Correct Answer: B. Redundant
+        Explanation: Redundant systems duplicate critical components to prevent service interruption in case of failure.
+    7.  Which device is directly controlled from a keyboard?
+        A. Card punch
+        B. Punched paper tape
+        C. Magnetic disk
+        D. Magnetic tape
+        E. None of these
+        Correct Answer: A. Card punch
+        Explanation: A card punch machine creates punched cards from keyboard input for data storage.
+    8.  SCSI is related to what?
+        A. Storage
+        B. Network data transfer
+        C. Keystroke rate
+        D. Picture resolution
+        E. None of these
+        Correct Answer: A. Storage
+        Explanation: Small Computer System Interface connects and transfers data between computers and peripherals.
+    9.  Which of these is an advantage of CD-ROMs as storage media?
+        A. Store large data inexpensively
+        B. Retrieve data faster than magnetic disks
+        C. Fewer errors than magnetic media
+        D. All of the above
+        E. None of these
+        Correct Answer: D. All of the above
+        Explanation: CD-ROMs are cost-effective, have high reliability, and can access data faster than magnetic disks.
+    10. Saving data to which storage keeps it intact even after the computer is turned off?
+        A. Secondary storage device
+        B. Primary storage device
+        C. RAM
+        D. Motherboard
+        E. None of these
+        Correct Answer: A. Secondary storage device
+        Explanation: Secondary storage like hard drives and SSDs retains data permanently until deleted.
+    11. Storage and memory differ in:
+        A. Price
+        B. Speed
+        C. Reliability
+        D. All of these
+        E. None of these
+        Correct Answer: D. All of these
+        Explanation: Storage is generally slower, less expensive, and more reliable for long-term retention than memory.
+    12. Which storage media can be rewritten by users multiple times?
+        A. CD-RW disks
+        B. CD-R disks
+        C. Zip disks
+        D. Both CD-RW disks and Zip disks
+        E. None of these
+        Correct Answer: D. Both CD-RW disks and Zip disks
+        Explanation: CD-RW and Zip disks allow data to be erased and rewritten multiple times.
+    13. The two basic types of disks are floppy disks and:
+        A. Hard disks
+        B. Soft disks
+        C. Low disks
+        D. All of the above
+        E. None of these
+        Correct Answer: A. Hard disks
+        Explanation: Floppy disks are portable magnetic storage, while hard disks offer higher capacity and speed.
+    14. Which device can store large amounts of data?
+        A. Floppy disk
+        B. Hard disk
+        C. CD-ROM
+        D. Zip disk
+        E. None of these
+        Correct Answer: B. Hard disk
+        Explanation: Hard disks provide high-capacity, long-term data storage.
+    15. Which is NOT a valid floppy disk capacity?
+        A. 360 KB
+        B. 720 KB
+        C. 1.24 MB
+        D. 1.44 MB
+        E. None of these
+        Correct Answer: C. 1.24 MB
+        Explanation: 1.24 MB is not a standard floppy disk size.
+
+-   **Input Devices**
+    1.  Which of these is considered a direct input device?
+        A. Optical scanner
+        B. Mouse
+        C. Light pen
+        D. Digitizer
+        Correct Answer: D. Digitizer
+        Explanation: A digitizer is a direct input device that allows the conversion of physical data (like drawings) into digital format.
+    2.  Which device can read data and convert it to a format that a computer can use?
+        A. Logic
+        B. Control unit
+        C. Input device
+        D. Output device
+        Correct Answer: C. Input device
+        Explanation: Input devices, such as keyboards and scanners, convert user input into data the computer can process.
+    3.  A __ camera is used to capture still images in digital format for use in a computer.
+        A. Digital
+        B. Analog
+        C. Classic
+        D. Film
+        E. None of these
+        Correct Answer: A. Digital
+        Explanation: A digital camera stores images electronically for easy transfer and editing.
+    4.  What type of device is a light pen?
+        A. Optical input device
+        B. Optical output device
+        C. Mechanical input device
+        D. Electronic input device
+        E. None of these
+        Correct Answer: A. Optical input device
+        Explanation: A light pen detects light from a screen, allowing direct interaction with display elements.
+    5.  Which key is combined with another to perform a specific task?
+        A. Control key
+        B. Function key
+        C. Space bar
+        D. Arrow key
+        E. None of these
+        Correct Answer: A. Control key
+        Explanation: The Control key modifies the function of other keys when pressed together.
+    6.  Which device is best suited for accepting handwritten input?
+        A. Pen
+        B. Stylus
+        C. Tablet PC
+        D. Mouse
+        E. None of these
+        Correct Answer: C. Tablet PC
+        Explanation: Tablet PCs allow handwriting input using a stylus or pen.
+    7.  The pattern of printed lines on most products is called:
+        A. Prices
+        B. Barcodes
+        C. Scanners
+        D. OCR
+        E. None of these
+        Correct Answer: B. Barcodes
+        Explanation: Barcodes store product information in machine-readable format.
+    8.  To convert paper into editable text, a scanner uses:
+        A. UPC
+        B. Scanning
+        C. Conversion
+        D. OCR
+        E. None of these
+        Correct Answer: D. OCR
+        Explanation: OCR (Optical Character Recognition) converts printed text into editable digital format.
+    9.  To place your image in a live video conference, you typically use a:
+        A. Webcam
+        B. Digital camera
+        C. Video camera
+        D. Scanner
+        E. None of these
+        Correct Answer: A. Webcam
+        Explanation: A webcam captures live video for conferencing.
+    10. Which device scans pictures and digitizes them for computer use?
+        A. CD-ROM
+        B. Plotter
+        C. Bar-coder
+        D. Scanner
+        E. None of these
+        Correct Answer: D. Scanner
+        Explanation: Scanners convert physical images into digital form.
+    11. Which device scans pictures and digitizes them for computer use?
+        A. CD-ROM
+        B. Plotter
+        C. Bar-coder
+        D. Scanner
+        E. None of these
+        Correct Answer: D. Scanner
+        Explanation: Scanners convert physical images into digital form.
+
+-   **Output Devices**
+    1.  Dot matrix and band printers are classified as what type?
+        A. Laser
+        B. Impact
+        C. Inkjet
+        D. Thermal
+        E. None of these
+        Correct Answer: B. Impact
+        Explanation: Impact printers physically strike paper to create images.
+    2.  Which unit measures dot-matrix printer speed?
+        A. ppm
+        B. dpi
+        C. cps
+        D. lpm
+        E. None of these
+        Correct Answer: C. cps
+        Explanation: Characters per second (cps) measures the output rate of impact printers.
+    3.  In a laser printer, which part transfers the image to paper?
+        A. Laser
+        B. Roller
+        C. Toner
+        D. Drum
+        E. None of these
+        Correct Answer: D. Drum
+        Explanation: The drum attracts toner particles and transfers them onto paper before fusing.
+    4.  Which device is often bought for home offices to handle both printing and scanning?
+        A. All-in-one peripherals
+        B. Photocopiers
+        C. Inkjet printers
+        D. Scanners
+        E. None of these
+        Correct Answer: A. All-in-one peripherals
+        Explanation: All-in-one devices combine printing, scanning, copying, and sometimes faxing.
+    5.  CRT stands for:
+        A. Cathode ray tube
+        B. Cathode ray technology
+        C. Current ray tube
+        D. Current ray technology
+        E. None of these
+        Correct Answer: A. Cathode ray tube
+        Explanation: CRT is the display technology used in older television and monitor screens.
+
+-   **General Hardware Components**
+    1.  The part of the computer system that you can physically touch is called:
+        A. Hardware
+        B. Data
+        C. Software
+        D. Input
+        Correct Answer: A. Hardware
+        Explanation: Hardware refers to the physical components of a computer, such as the keyboard, monitor, and CPU.
+    2.  A remote control that is used to turn a machine on or off is also called a:
+        A. Class
+        B. Interface
+        C. Message
+        D. Instance
+        Correct Answer: B. Interface
+        Explanation: An interface is a method of interacting with and controlling external devices or software systems.
+    3.  The motherboard is best described as what?
+        A. Circuit board housing peripherals
+        B. Same as the CPU chip
+        C. The first chip accessed at startup
+        D. Circuit board containing CPU and other chips
+        E. None of these
+        Correct Answer: D. Circuit board containing CPU and other chips
+        Explanation: The motherboard connects and allows communication between the CPU, memory, and other components.
+    4.  ICs are classified based on what?
+        A. Manufacturing company
+        B. Type of computer
+        C. Number of transistors
+        D. A and B
+        E. None of these
+        Correct Answer: C. Number of transistors
+        Explanation: Integrated circuits are categorized by their transistor count (e.g., SSI, MSI, LSI, VLSI).
+    5.  The motherboard is:
+        A. Circuit board with CPU and other chips
+        B. Same as CPU chip
+        C. First chip accessed at startup
+        D. Circuit board for peripheral devices
+        E. None of these
+        Correct Answer: A. Circuit board with CPU and other chips
+        Explanation: The motherboard houses the CPU, memory, and connectors for peripherals, forming the main system board.
+    6.  The term that refers to hardware added to a computer to improve functionality is:
+        A. System add-on
+        B. Peripheral device
+        C. Digital device
+        D. Disk pack
+        E. None of these
+        Correct Answer: B. Peripheral device
+        Explanation: Peripheral devices are external components like printers, scanners, or storage drives.

@@ -1,0 +1,360 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MCQsMind Design System — Institutional, professional, trustworthy
+   All colors MUST be HSL. */
+
+@layer base {
+  :root {
+    --background: 30 20% 98%; /* Soft warm light gray */
+    --foreground: 220 15% 15%; /* Softer dark text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    --primary: 226 50% 45%; /* Deep indigo / muted blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 25%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 220 14% 94%;
+    --accent-foreground: 220 20% 15%;
+
+    --destructive: 0 65% 55%; /* Less saturated red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 226 50% 45%;
+
+    --radius: 0.75rem; /* 12px default corner radius */
+
+    /* Sidebar — dark graphite */
+    --sidebar-background: 220 15% 12%;
+    --sidebar-foreground: 220 14% 85%;
+    --sidebar-primary: 226 50% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 220 14% 95%;
+    --sidebar-border: 220 15% 16%;
+    --sidebar-ring: 226 50% 60%;
+    --sidebar-muted: 220 10% 55%;
+
+    /* Status colors - reduced saturation */
+    --status-complete: 150 50% 45%; /* Soft emerald */
+    --status-complete-foreground: 0 0% 100%;
+    --status-flagged: 35 85% 55%; /* Controlled amber */
+    --status-flagged-foreground: 0 0% 100%;
+    --status-incomplete: 0 65% 55%;
+    --status-incomplete-foreground: 0 0% 100%;
+
+    /* Difficulty */
+    --difficulty-easy: 150 50% 45%;
+    --difficulty-medium: 35 85% 55%;
+    --difficulty-hard: 0 65% 55%;
+
+    /* Chart colors */
+    --chart-1: 220 70% 45%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 0 72% 51%;
+    --chart-5: 262 60% 55%;
+
+    /* Studio premium tokens */
+    --studio-glass: 0 0% 100% / 0.7;
+    --studio-glass-border: 220 13% 90% / 0.5;
+    --studio-glow: 220 70% 45% / 0.08;
+    --studio-shadow: 0 4px 24px -4px hsl(220 20% 10% / 0.08);
+    --studio-shadow-hover: 0 8px 32px -4px hsl(220 20% 10% / 0.12);
+    --studio-gradient-start: 220 70% 45%;
+    --studio-gradient-end: 262 60% 55%;
+  }
+
+  .dark {
+    --background: 220 15% 10%;
+    --foreground: 220 14% 90%;
+
+    --card: 220 15% 13%;
+    --card-foreground: 220 14% 90%;
+
+    --popover: 220 15% 13%;
+    --popover-foreground: 220 14% 90%;
+
+    --primary: 226 50% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 16%;
+    --secondary-foreground: 220 14% 90%;
+
+    --muted: 220 15% 16%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 220 15% 18%;
+    --accent-foreground: 220 14% 90%;
+
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 226 50% 60%;
+
+    /* Dark mode sidebar - similar to dark mode background but slightly darker */
+    --sidebar-background: 220 15% 8%;
+    --sidebar-foreground: 220 14% 75%;
+    --sidebar-primary: 226 50% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 14%;
+    --sidebar-accent-foreground: 220 14% 90%;
+    --sidebar-border: 220 15% 16%;
+    --sidebar-ring: 226 50% 60%;
+    --sidebar-muted: 220 10% 50%;
+
+    /* Studio premium tokens (dark) */
+    --studio-glass: 222 30% 12% / 0.7;
+    --studio-glass-border: 222 20% 18% / 0.5;
+    --studio-glow: 220 70% 55% / 0.1;
+    --studio-shadow: 0 4px 24px -4px hsl(0 0% 0% / 0.3);
+    --studio-shadow-hover: 0 8px 32px -4px hsl(0 0% 0% / 0.4);
+    --studio-gradient-start: 220 70% 55%;
+    --studio-gradient-end: 262 60% 60%;
+  }
+
+  .high-contrast-light {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 240 100% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 90%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 15%;
+    --accent: 0 0% 90%;
+    --accent-foreground: 0 0% 0%;
+    --border: 0 0% 0%;
+    --input: 0 0% 0%;
+    --ring: 240 100% 30%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 90%;
+    --sidebar-border: 0 0% 0%;
+  }
+
+  .high-contrast-dark {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 60 100% 50%; /* Yellow for high contrast */
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 90%;
+    --accent: 0 0% 20%;
+    --accent-foreground: 0 0% 100%;
+    --border: 0 0% 100%;
+    --input: 0 0% 100%;
+    --ring: 60 100% 50%;
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 20%;
+    --sidebar-border: 0 0% 100%;
+    --sidebar-primary: 60 100% 50%;
+    --sidebar-primary-foreground: 0 0% 0%;
+  }
+
+  .true-black {
+    --background: 0 0% 0%;
+    --card: 0 0% 3%;
+    --popover: 0 0% 3%;
+    --sidebar-background: 0 0% 0%;
+    --sidebar-accent: 220 15% 10%;
+    --sidebar-border: 220 15% 10%;
+    --border: 220 15% 10%;
+    --input: 220 15% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  /* Global WCAG Focus Ring */
+  *:focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 2px;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      "Inter",
+      system-ui,
+      -apple-system,
+      sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    line-height: 1.6; /* Increased readability */
+  }
+
+  /* Typography scale */
+  h1 {
+    @apply text-[24px] md:text-[28px] font-semibold tracking-tight;
+  }
+  h2 {
+    @apply text-[16px] md:text-[18px] font-medium tracking-tight;
+  }
+  p {
+    @apply text-[14px] md:text-[15px] font-normal;
+  }
+  small {
+    @apply text-[12px] text-muted-foreground;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  }
+  .shadow-soft-md {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  /* Touch target — minimum 44px for WCAG */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Safe area utilities for notched devices */
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Hide scrollbars on touch devices */
+  @media (hover: none) and (pointer: coarse) {
+    .scrollbar-thin {
+      scrollbar-width: none;
+    }
+    .scrollbar-thin::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  /* Studio premium utilities */
+  .studio-glass {
+    background: hsl(var(--studio-glass));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--studio-glass-border));
+  }
+
+  .studio-card {
+    background: hsl(var(--studio-glass));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--studio-glass-border));
+    border-radius: 0.75rem;
+    box-shadow: var(--studio-shadow);
+    transition:
+      box-shadow 0.2s ease,
+      transform 0.15s ease;
+  }
+
+  .studio-card:hover {
+    box-shadow: var(--studio-shadow-hover);
+  }
+
+  .studio-gradient-text {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--studio-gradient-start)),
+      hsl(var(--studio-gradient-end))
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .studio-glow {
+    box-shadow: 0 0 20px hsl(var(--studio-glow));
+  }
+
+  @keyframes studio-pulse {
+    0%,
+    100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  .studio-ai-pulse {
+    animation: studio-pulse 2s ease-in-out infinite;
+  }
+
+  /* Studio workspace scoped styles */
+  .studio-workspace {
+    --studio-editor-max-width: 720px;
+  }
+
+  .studio-editor-prose {
+    max-width: var(--studio-editor-max-width);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+
+  .studio-editor-prose h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+  .studio-editor-prose h2 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
+  .studio-editor-prose h3 { font-size: 22px; font-weight: 600; }
+  .studio-editor-prose h4 { font-size: 18px; font-weight: 500; }
+
+  .studio-typewriter {
+    padding-top: 40vh !important;
+    padding-bottom: 40vh !important;
+  }
+
+  .studio-surface {
+    background: hsl(var(--studio-glass));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid hsl(var(--studio-glass-border));
+  }
+}
